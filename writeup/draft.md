@@ -1,6 +1,6 @@
 # Safety fine-tuning learns the shortcuts its data offers (draft)
 
-_Auto-assembled 2026-12-04 14:07 IST from the results on disk. Every number is tied to an experiment file (experiments/EXP-###.md) or a pre-registered test (prereg/). Hand-written text, if any, is in writeup/draft_handwritten.md and is included below._
+_Auto-assembled 2026-12-04 20:08 IST from the results on disk. Every number is tied to an experiment file (experiments/EXP-###.md) or a pre-registered test (prereg/). Hand-written text, if any, is in writeup/draft_handwritten.md and is included below._
 
 ## Headline: Safety fine-tuning learns the shortcuts its data offers
 

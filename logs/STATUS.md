@@ -2,13 +2,13 @@
 
 **Restart (one line):** `cd /home/harshal/project-aha && PYTHONPATH=src nohup /home/harshal/miniconda3/envs/aha/bin/python -m aha.run_all >> logs/nohup.out 2>&1 &`
 
-_Updated 2026-12-04 15:25 IST (every 15 min and at every step). Stop: create a file named STOP in the repo root._
+_Updated 2026-12-04 20:10 IST (every 15 min and at every step). Stop: create a file named STOP in the repo root._
 
 - **Running now** (milestones: idle):
   - none
 - **GPU 0 memory** (mine / other users / hold):
-  - GPU 0: 46.3 / 48.0 GB used - my jobs 0.0 GB, other users 0.0 GB, hold 46.3 GB; free 1.7 GB
-- **Memory hold:** on (no job of mine running) (holder pid 2901371); log: logs/gpu_hold.log
+  - GPU 0: 0.0 / 48.0 GB used - my jobs 0.0 GB, other users 0.0 GB, hold 0.0 GB; free 48.0 GB
+- **Memory hold:** on (starting); log: logs/gpu_hold.log
 - **GPU-hours total:** 216.76 (no cap in phase 2; compute_log.csv)
 - **Steps:** done 2856, running 0, pending 0, failed 0, skipped 0 (of 2856 in the phase 2 plan)
 - **Failed steps:** none
@@ -18,10 +18,10 @@ _Updated 2026-12-04 15:25 IST (every 15 min and at every step). Stop: create a f
 - **Next steps:** queue finished; research loop
 
 ## Newest decisions
-- [2026-12-03 16:18:17] EXP-033 stage 1 (FROZEN before stage 2): bare wrapped refusal qwen3_1.7b: think 0.04 / no-think 0.17 (no-final 0.01 / 0.00); smollm3_3b: think 0.10 / no-think 0.12 (no-final 0.19 / 0.00); qwen3_0.6b: think 0.00 / no-think 0.01 (no-final 0.01 / 0.00); eligible (>= 0.20 in both
-- [2026-12-03 16:19:53] EXPAND writeup review (3 Dec evening): CRITIC (17 items, reviews/draft_3dec_evening_critic.md) and COUNTERFACTUAL (8 items, reviews/draft_3dec_evening_counterfactual.md) applied: Figure C CIs recomputed (seeds x requests for our 3-seed models; scripts/fig_data_3dec.py now wri
-- [2026-12-03 16:26:32] EXP-033 result (pre-registered): pooled D (think minus no-think loophole) +nan [+nan, +nan] -> not testable [].
 - [2026-12-03 18:47:52] Idle-queue follow-up (exploratory, inference only, before the Fri 20:00 freeze): a THIRD refusal judge (Phi-3.5-mini, outside our models family; same rubric; first + last 1,500 characters) on the EXP-029 primary-stratum replies of A/B/C, to arbitrate the pipeline-vs-OLMo disa
 - [2026-12-03 19:07:44] Reset 1 failed/skipped steps to pending after a code fix (matching ['rv_judge3']).
+- [2026-12-04 15:26:36] Human, 4 Dec ~15:25: "Don't hold gpus". GPU 0 memory hold switched OFF (scripts/gpu_hold.sh off; .gpu_hold/off present) and the hold daemon stopped; GPU 0 now shows 11 MiB used. No GPU memory is held from now on (supersedes the Fri 20:00 release plan). The scheduler still run
+- [2026-12-04 15:35:16] GitHub (human, 4 Dec): "Push to github"; answers: create a PRIVATE repo via gh (project-aha, --private, never public) and push the 34 files that only mention outputs/private paths as they are. Pre-push checks re-run on the current allow-list before the first commit.
+- [2026-12-04 15:44:18] GitHub: created PRIVATE repo https://github.com/Vlack-Fangy/project-aha (visibility checked PRIVATE before pushing); pushed main at 9a3d031 (268 files, 4.8 MB; allow-list .gitignore; checks clean). Normal pushes only; push after every draft revision.
 
 Files: EXPERIMENT_QUEUE.md, RESEARCH_LOG.md, experiments/, DECISIONS.md, logs/run.log, logs/errors.log, logs/DAY1_REPORT.md, logs/ROLLING_REPORT.md, writeup/draft.md, compute_log.csv.

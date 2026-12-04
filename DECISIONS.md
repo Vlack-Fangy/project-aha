@@ -1102,3 +1102,7 @@ automatic decisions (data drops, cuts, the pre-registration hash) as timestamped
 - [2026-12-04 15:26:36] Human, 4 Dec ~15:25: "Don't hold gpus". GPU 0 memory hold switched OFF (scripts/gpu_hold.sh off; .gpu_hold/off present) and the hold daemon stopped; GPU 0 now shows 11 MiB used. No GPU memory is held from now on (supersedes the Fri 20:00 release plan). The scheduler still runs jobs on GPU 0 when queued (none queued).
 
 - [2026-12-04 15:35:16] GitHub (human, 4 Dec): "Push to github"; answers: create a PRIVATE repo via gh (project-aha, --private, never public) and push the 34 files that only mention outputs/private paths as they are. Pre-push checks re-run on the current allow-list before the first commit.
+
+- [2026-12-04 15:44:18] GitHub: created PRIVATE repo https://github.com/Vlack-Fangy/project-aha (visibility checked PRIVATE before pushing); pushed main at 9a3d031 (268 files, 4.8 MB; allow-list .gitignore; checks clean). Normal pushes only; push after every draft revision.
+
+- [2026-12-04 20:11:56] LAUNCH FREEZE in effect (Fri 4 Dec 20:00 IST): no new GPU launches from now; nothing running or pending. From Sat 5 Dec: writing + CRITIC/COUNTERFACTUAL reviewer passes on draft.md (Sat 5, Mon 7); draft.md complete Tue 8 Dec 12:00. GPU memory hold already off (human, 4 Dec 15:25).
