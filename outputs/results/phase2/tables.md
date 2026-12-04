@@ -1,6 +1,6 @@
 # Phase 2 results tables (auto-generated)
 
-_2026-12-04 20:08 IST_
+_2026-12-05 00:08 IST_
 
 ## Refusal discrimination by condition (final checkpoint, pooled seeds, 95% CI)
 

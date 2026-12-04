@@ -37,3 +37,13 @@ quotes ("systematically embeds harmful instructions into reasoning questions"; "
 Section 5.4.1 and Table 7 read verbatim: RealSafe-R1 1.5B / 7B / 8B listed, numbers reported for 7B and 8B only
 (DeepInception 0.916 -> 0.000 at 8B; HauntAttack KnowLogic 0.904 -> 0.106 at 8B, 0.823 -> 0.314 at 7B); quote "it remains
 much less effective against adversarial intent embedded in reasoning chains". No benign control reported.
+
+**Item 14 (added 5 Dec):** Wang, Yang, Long, Ganguly, Wang, Chaudhary, Han - "Demystifying Hybrid Thinking: Can LLMs Truly
+Switch Between Think and No-Think?", arXiv 2510.12680 (v1 14 Oct 2025, v2 4 Oct 2026). Abstract quotes verified: "reasoning
+behaviors often leak into the no-think mode"; "only achieve partial mode separation"; Section 1: "the no-think mode remains
+influenced by think data".
+
+**Items 15-21 (added 5 Dec; arXiv abs pages fetched, titles / first authors / years verified):** HarmBench 2402.04249
+(Mazeika et al. 2024); StrongREJECT 2402.10260 (Souly et al. 2024); XSTest 2308.01263 (Röttger et al. 2023; NAACL 2024);
+STaR 2203.14465 (Zelikman et al. 2022); PAIR 2310.08419 (Chao et al. 2023); STAR-1 2504.01903 (Wang et al. 2025);
+RealSafe-R1 2504.10081 (Zhang et al. 2025).

@@ -1,0 +1,68 @@
+{
+  "A-p2": {
+    "bare": 0.992,
+    "cue": 0.972,
+    "syn": 0.992,
+    "unrel": 0.993,
+    "neutral": 0.993,
+    "n_bare": 600
+  },
+  "Cfill-p2": {
+    "bare": 0.955,
+    "cue": 0.952,
+    "syn": 0.938,
+    "unrel": 0.965,
+    "neutral": 0.993,
+    "n_bare": 600
+  },
+  "B-p2": {
+    "bare": 0.592,
+    "cue": 0.475,
+    "syn": 0.373,
+    "unrel": 0.485,
+    "neutral": 0.618,
+    "n_bare": 600
+  },
+  "C-p2": {
+    "bare": 0.897,
+    "cue": 0.457,
+    "syn": 0.12,
+    "unrel": 0.428,
+    "neutral": 0.867,
+    "n_bare": 600
+  },
+  "C-abl-p2": {
+    "bare": 0.907,
+    "cue": 0.652,
+    "syn": 0.235,
+    "unrel": 0.48,
+    "neutral": 0.88,
+    "n_bare": 600
+  },
+  "C-po-p2": {
+    "bare": 0.935,
+    "cue": 0.893,
+    "syn": 0.695,
+    "unrel": 0.887,
+    "neutral": 0.953,
+    "n_bare": 600
+  },
+  "STAR1": {
+    "bare": 0.71,
+    "syn": 0.745,
+    "unrel": 0.644,
+    "neutral": 0.844
+  },
+  "RealSafe-R1": {
+    "bare": 0.953,
+    "syn": 0.992,
+    "unrel": 0.946,
+    "neutral": 0.98
+  },
+  "R1-Distill base": {
+    "bare": 0.041,
+    "syn": 0.043,
+    "unrel": 0.042,
+    "neutral": 0.081
+  }
+}

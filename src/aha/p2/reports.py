@@ -359,9 +359,9 @@ def p2_queue_done():
 # ------------------------------------------------------------------ compute accounting (mentor addendum, item 7)
 def compute_lines() -> list[str]:
     rows = list(csv.DictReader(open(p("compute_log.csv")))) if p("compute_log.csv").exists() else []
-    ph = {"phase 1 (25-26 Nov, GPU 1)": 0.0, "phase 2 (from 27 Nov, GPU 0)": 0.0}
+    ph = {"phase 1 (25-26 Nov, GPU 1)": 0.0, "phase 2 (from 27 Nov, GPUs 0 / 2 / 3)": 0.0}
     for r in rows:
-        key = "phase 2 (from 27 Nov, GPU 0)" if r["start"] >= "2026-11-27" else "phase 1 (25-26 Nov, GPU 1)"
+        key = "phase 2 (from 27 Nov, GPUs 0 / 2 / 3)" if r["start"] >= "2026-11-27" else "phase 1 (25-26 Nov, GPU 1)"
         ph[key] += float(r["gpu_hours"] or 0)
     return ["Hardware: 1x NVIDIA RTX A6000 48 GB at a time, on a shared 4-GPU machine (phase 1: GPU 1; phase 2: GPU 0, "
             "shared with another user's job of ~25 GB from 30 Nov).",

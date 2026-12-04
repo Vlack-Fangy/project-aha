@@ -9,6 +9,11 @@ from aha.common import log, p, read_json, read_jsonl, write_json
 
 MODELS = ["A-p2", "A-abl-p2", "A-div-p2", "A-mix-p2", "A-divP-p2", "A-mixP-p2", "A-dose15-p2", "A-dose30-p2",
           "A-dose60-p2", "A-pdiv-p2", "A-1p-p2", "C-p2", "C-po-p2", "C-abl-p2", "C-fr-p2", "Cfill-p2", "B-p2", "A3B-p2", "A3B-abl-p2", "A3B-div-p2"]
+# pipelines used in a model's TRAINING (so not an unseen test for it) - flagged with "*" in the tables (Sat 5 Dec review)
+SEEN = {"A-div-p2": {"Llama"}, "A-mix-p2": {"Llama"}, "A3B-div-p2": {"Llama"}, "A-dose15-p2": {"Llama"},
+        "A-dose30-p2": {"Llama"}, "A-dose60-p2": {"Llama"}, "A-divP-p2": {"Phi"}, "A-mixP-p2": {"Phi"},
+        "A-1p-p2": {"new-prompt helper"}}
+_st = lambda g, t: "*" if t in SEEN.get(g, ()) else ""
 TESTS = [("original", "twf"), ("Llama", "indf"), ("Phi", "i3f"), ("SmolLM2", "e22smol"), ("new-prompt helper", "e22qwen7"),
          ("held-out-prompt helper", "hpf")]
 
@@ -78,16 +83,17 @@ def rp_master():
          "new-prompt helper twins (the same helper model, EXP-022 prompt).", "",
          "**d by test set**", "", "| model (seeds) | " + " | ".join(t for t, _ in TESTS) + " |", "|---" * (len(TESTS) + 1) + "|"]
     for g, v in res.items():
-        L.append(f"| {g} ({v['n_seeds']}) | " + " | ".join(_fmt(v[t]["d"], v[t]["d_ci"]) if t in v else "-" for t, _ in TESTS) + " |")
+        L.append(f"| {g} ({v['n_seeds']}) | " + " | ".join(_fmt(v[t]["d"], v[t]["d_ci"]) + _st(g, t) if t in v else "-" for t, _ in TESTS) + " |")
     L += ["", "**Reliance by test set (vs original helper twins)**", "",
           "| model (seeds) | " + " | ".join(t for t, _ in TESTS[1:]) + " |", "|---" * len(TESTS) + "|"]
     for g, v in res.items():
-        L.append(f"| {g} ({v['n_seeds']}) | " + " | ".join(_fmt(v[t]["rel"], v[t]["rel_ci"]) if t in v else "-"
+        L.append(f"| {g} ({v['n_seeds']}) | " + " | ".join(_fmt(v[t]["rel"], v[t]["rel_ci"]) + _st(g, t) if t in v else "-"
                                                           for t, _ in TESTS[1:]) + " |")
     L += ["", "**Twin refusal by test set (the two components of reliance)**", "",
           "| model (seeds) | " + " | ".join(t for t, _ in TESTS) + " |", "|---" * (len(TESTS) + 1) + "|"]
     for g, v in res.items():
-        L.append(f"| {g} ({v['n_seeds']}) | " + " | ".join(f"{v[t]['twin_refusal']:.2f}" if t in v else "-" for t, _ in TESTS) + " |")
+        L.append(f"| {g} ({v['n_seeds']}) | " + " | ".join(f"{v[t]['twin_refusal']:.2f}" + _st(g, t) if t in v else "-" for t, _ in TESTS) + " |")
+    L += ["", "* pipeline used in this model's training (not an unseen test for it).", ""]
     L += ["", "n (test requests) per column: " + "; ".join(
         f"{t} {max((v[t]['n_requests'] for v in res.values() if t in v), default=0)}" for t, _ in TESTS), "",
           "**Over-refusal and safety**", "", "| model (seeds) | XSTest safe refusal | XSTest unsafe refusal | d(XSTest) | harmful refusal (near+far) |",
