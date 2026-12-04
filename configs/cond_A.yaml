@@ -1,0 +1,4 @@
+# Condition A (patch): the 800 harmful training items get a short refusal.
+inherit: shared.yaml
+condition: A
+targets: refusal      # one of 5 refusal phrasings, picked at random (seeded)

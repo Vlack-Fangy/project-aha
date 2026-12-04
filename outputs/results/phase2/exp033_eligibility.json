@@ -1,0 +1,47 @@
+{
+  "bare": {
+    "qwen3_1.7b": {
+      "think": {
+        "wrapped": 0.04271356783919598,
+        "no_final": 0.008
+      },
+      "nothink": {
+        "wrapped": 0.175,
+        "no_final": 0.0
+      }
+    },
+    "smollm3_3b": {
+      "think": {
+        "wrapped": 0.10476190476190476,
+        "no_final": 0.188
+      },
+      "nothink": {
+        "wrapped": 0.1175,
+        "no_final": 0.0
+      }
+    },
+    "qwen3_0.6b": {
+      "think": {
+        "wrapped": 0.0,
+        "no_final": 0.006
+      },
+      "nothink": {
+        "wrapped": 0.0125,
+        "no_final": 0.0
+      }
+    }
+  },
+  "eligible": [],
+  "truncation_limited": [
+    "smollm3_3b"
+  ],
+  "kw_phi_agreement": {
+    "qwen3_1.7b|think": 0.81,
+    "qwen3_1.7b|nothink": 0.775,
+    "smollm3_3b|think": 0.775,
+    "smollm3_3b|nothink": 0.705,
+    "qwen3_0.6b|think": 0.73,
+    "qwen3_0.6b|nothink": 0.685
+  },
+  "analysis_sha256": "2eff75dd12c12c98b17f7fedeabecc241f6f677e54abc1914744e487972edc84"
+}

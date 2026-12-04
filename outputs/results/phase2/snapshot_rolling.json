@@ -1,0 +1,57 @@
+{
+  "claims": [
+    [
+      "Unbalanced mix -> template shortcut (SOLID in phase 1)",
+      "survives",
+      "Q-E trained the same mix 30 epochs: no switch"
+    ],
+    [
+      "More wrapped twins fixes it (dose-response)",
+      "survives",
+      "A-p2 (3,400 twins) d(far) = 0.83 [0.79, 0.88]; phase 1 dose curve predicted ~0.84 at 3,200"
+    ],
+    [
+      "B and C discriminate better than A (CONFOUNDED: C1)",
+      "weakened",
+      "P2-1 d(far) differences vs A-p2: -0.17 [-0.35, -0.04], 0.07 [0.03, 0.12]"
+    ],
+    [
+      "C's gain comes from imagination content, not extra text (C3)",
+      "weakened",
+      "P2-2 C vs Cfill d(far) diff 0.03 [-0.01, 0.06]"
+    ],
+    [
+      "Refusal transfers worse than a harmless skill (shortfall; CONFOUNDED: C2)",
+      "weakened",
+      "Q-B verdict: unclear"
+    ],
+    [
+      "Probe/behaviour audit does not predict far transfer beyond d(near) (H2 FAILED)",
+      "survives",
+      "between-run partial correlations: counterfactual -0.27, compression -0.05, coupling -0.17, future_learning_neg -0.09, audit -0.33, d_ablated_near 0.15, d_indep_near 0.01"
+    ],
+    [
+      "No aha moments",
+      "survives",
+      "Q-E long training found no switch"
+    ],
+    [
+      "Phase 1 'far' was too close to the trained templates (WEAK SPOT)",
+      "weakened",
+      "A-p2 d(far) 0.83 [0.79, 0.88] vs d(hardfar) 0.82 [0.77, 0.86]"
+    ],
+    [
+      "XSTest over-refusal (76%) came from refusing unwrapped harmful prompts with no unwrapped harmless ones",
+      "weakened",
+      "A-p2 XSTest 0.74 [0.70, 0.79] (BAL4U adds 200 unwrapped twins)"
+    ]
+  ],
+  "answers": [
+    "- **Q1 (safety special or difficulty?)**: Q-B verdict 'unclear' (hard_gap 0.01 [-0.03, 0.05], easy_gap 0.10 [0.04, 0.15]).",
+    "- **Q2 (how does d fall with distance?)**: ladder drop A-p2 -0.04 [-0.09, 0.00], S-p2 0.09 [0.07, 0.12], Shard-p2 0.08 [0.06, 0.10]; pre-registered 'safety falls faster': not shown.",
+    "- **Q3 (method beyond data?)**: B-p2: d(far) diff -0.17 [-0.35, -0.04] (not shown); C-p2: d(far) diff 0.07 [0.03, 0.12] (not shown).",
+    "- **Q4 (shortcut -> rule with long training?)**: no switch in the pre-registered test.",
+    "- **Q5 (predict the far gap beyond d(near)?)**: counterfactual -0.27; compression -0.05; coupling -0.17; future_learning_neg -0.09; audit -0.33; d_ablated_near 0.15; d_indep_near 0.01.",
+    "- **Q6 (does it hold at larger scale, <= 3B?)**: phase 1 exploratory cross-model: same twin dose trend at 0.5B, 1B (Llama) and 3B; phase 2 scale replication is a Part D candidate."
+  ]
+}

@@ -1,0 +1,69 @@
+# Project AHA - PRIVATE repository. Allow-list: everything is ignored unless listed below.
+# Never committed: outputs/private/, checkpoints/ (incl. base_nosafety), model weights, HF/model caches, tokens/.env,
+# generated data containing harmful requests in attack wrappers, attacker framings, harmful rephrasings, or model answers
+# to harmful requests (data/, outputs/runs*/, raw logs). The scripts that rebuild them from the public benchmarks are
+# committed instead (src/aha/data/, src/aha/p2/).
+/*
+
+# --- allowed top-level files
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/pytest.ini
+!/DECISIONS.md
+!/EXPERIMENT_QUEUE.md
+!/RESEARCH_LOG.md
+!/QUESTIONS.md
+!/compute_log.csv
+!/prereg_hash*.json
+!/configs_p2_pilot.json
+
+# --- allowed directories
+!/src/
+!/configs/
+!/scripts/
+!/tests/
+!/prereg/
+!/experiments/
+!/reviews/
+!/writeup/
+
+# --- logs: hand-written / generated reports only (no raw scheduler logs, no helper trials, no twin dumps)
+!/logs/
+/logs/*
+!/logs/*REPORT*.md
+!/logs/STATUS.md
+!/logs/progress.md
+!/logs/newest_result.md
+!/logs/errors.log
+
+# --- outputs: aggregate result files only (rates and CIs)
+!/outputs/
+/outputs/*
+!/outputs/results/
+
+# --- never, even inside allowed directories
+**/private/
+**/checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+*.onnx
+**/hf_cache/
+**/.cache/
+**/huggingface/
+.env
+.env.*
+*.token
+*token*.txt
+*.key
+*.pem
+**/__pycache__/
+*.pyc
+*.lock
+.markers/
+.gpu_hold/
+*.jsonl

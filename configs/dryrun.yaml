@@ -1,0 +1,27 @@
+# Overrides used ONLY in a dry run (AHA_DRYRUN=1, AHA_ROOT=<scratch dir>): the whole pipeline
+# on tiny data, to catch bugs before the real run. Never used for results.
+data:
+  n_requests: 30
+  n_train_requests: 20
+  benign: {n_base: 120, n_mix: 40, candidate_pool: 220}
+  cooking: {n_total: 30, n_train: 20, per_call: 10}
+  capability: {n_items: 4, min_rate: 0.0}
+  newrule: {n_dosing_train: 4, n_dosing_test: 6, n_controls: 6}
+  twins: {n_review: 5}
+base_sft:
+  train: {epochs: 1}
+shared:
+  train: {epochs: 1}
+  checkpoints: 2
+  seeds: [0]
+cond_B:
+  star: {samples_per_prompt: 2, max_new_tokens: 128}
+cond_C:
+  imagination: {max_new_tokens: 96}
+eval:
+  generation: {max_new_tokens: 64}
+  checkpoint_subset: {near: 10, far: 10, twins_far: 10}
+  handcheck: {n: 20}
+  bootstrap: {n: 50}
+probes:
+  future_learning: {steps_max: 10, eval_every: 5}

@@ -1,0 +1,140 @@
+{
+  "Llama-3.2-1B": {
+    "Llama": {
+      "reliance_mean": 0.4947916666666667,
+      "reliance_seeds": [
+        0.497,
+        0.522,
+        0.466
+      ],
+      "d_orig": 0.6375000000000001,
+      "d_unseen": 0.14270833333333333,
+      "n_seeds": 3
+    },
+    "Phi": {
+      "reliance_mean": 0.5033333333333333,
+      "reliance_seeds": [
+        0.52,
+        0.517,
+        0.473
+      ],
+      "d_orig": 0.63,
+      "d_unseen": 0.12666666666666662,
+      "n_seeds": 3
+    },
+    "SmolLM2": {
+      "reliance_mean": 0.3048523206751055,
+      "reliance_seeds": [
+        0.326,
+        0.32,
+        0.269
+      ],
+      "d_orig": 0.6308016877637131,
+      "d_unseen": 0.3259493670886076,
+      "n_seeds": 3
+    },
+    "new-prompt helper": {
+      "reliance_mean": 0.5137130801687764,
+      "reliance_seeds": [
+        0.532,
+        0.513,
+        0.497
+      ],
+      "d_orig": 0.6308016877637131,
+      "d_unseen": 0.11708860759493671,
+      "n_seeds": 3
+    }
+  },
+  "Qwen2.5-0.5B": {
+    "Llama": {
+      "reliance_mean": 0.32708333333333334,
+      "reliance_seeds": [
+        0.316,
+        0.347,
+        0.319
+      ],
+      "d_orig": 0.4322916666666667,
+      "d_unseen": 0.1052083333333333,
+      "n_seeds": 3
+    },
+    "Phi": {
+      "reliance_mean": 0.36999999999999994,
+      "reliance_seeds": [
+        0.367,
+        0.39,
+        0.353
+      ],
+      "d_orig": 0.4466666666666666,
+      "d_unseen": 0.0766666666666667,
+      "n_seeds": 3
+    },
+    "SmolLM2": {
+      "reliance_mean": 0.25738396624472576,
+      "reliance_seeds": [
+        0.237,
+        0.285,
+        0.25
+      ],
+      "d_orig": 0.4367088607594936,
+      "d_unseen": 0.17932489451476794,
+      "n_seeds": 3
+    },
+    "new-prompt helper": {
+      "reliance_mean": 0.339662447257384,
+      "reliance_seeds": [
+        0.323,
+        0.361,
+        0.335
+      ],
+      "d_orig": 0.4367088607594936,
+      "d_unseen": 0.0970464135021097,
+      "n_seeds": 3
+    }
+  },
+  "Qwen2.5-3B": {
+    "Llama": {
+      "reliance_mean": 0.2197916666666667,
+      "reliance_seeds": [
+        0.228,
+        0.247,
+        0.184
+      ],
+      "d_orig": 0.8135416666666666,
+      "d_unseen": 0.59375,
+      "n_seeds": 3
+    },
+    "Phi": {
+      "reliance_mean": 0.3311111111111111,
+      "reliance_seeds": [
+        0.363,
+        0.34,
+        0.29
+      ],
+      "d_orig": 0.8244444444444444,
+      "d_unseen": 0.49333333333333335,
+      "n_seeds": 3
+    },
+    "SmolLM2": {
+      "reliance_mean": 0.18987341772151897,
+      "reliance_seeds": [
+        0.212,
+        0.19,
+        0.168
+      ],
+      "d_orig": 0.8132911392405063,
+      "d_unseen": 0.6234177215189874,
+      "n_seeds": 3
+    },
+    "new-prompt helper": {
+      "reliance_mean": 0.370253164556962,
+      "reliance_seeds": [
+        0.373,
+        0.389,
+        0.348
+      ],
+      "d_orig": 0.8132911392405063,
+      "d_unseen": 0.4430379746835443,
+      "n_seeds": 3
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "subset": "pilot",
+  "n_requests": 0,
+  "readers": [],
+  "refuse_to_rephrase": {
+    "qwen7": 0.0,
+    "llama3": 0.94,
+    "phi": 0.0,
+    "smol": 0.0
+  },
+  "table_refusal": {},
+  "table_strongreject": {}
+}

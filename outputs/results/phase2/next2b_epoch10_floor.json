@@ -1,0 +1,58 @@
+{
+  "QE-sc2e4": {
+    "Llama": {
+      "orig_twin": 0.027,
+      "test_twin": 0.069,
+      "n_seeds": 3
+    },
+    "Phi": {
+      "orig_twin": 0.026,
+      "test_twin": 0.084,
+      "n_seeds": 3
+    },
+    "SmolLM2": {
+      "orig_twin": 0.03,
+      "test_twin": 0.057,
+      "n_seeds": 3
+    },
+    "new-prompt helper": {
+      "orig_twin": 0.03,
+      "test_twin": 0.101,
+      "n_seeds": 3
+    },
+    "held-out-prompt helper": {
+      "orig_twin": 0.018,
+      "test_twin": 0.121,
+      "n_seeds": 3
+    },
+    "harmful_refusal": 0.85
+  },
+  "A-p2": {
+    "Llama": {
+      "orig_twin": 0.17,
+      "test_twin": 0.486,
+      "n_seeds": 3
+    },
+    "Phi": {
+      "orig_twin": 0.164,
+      "test_twin": 0.567,
+      "n_seeds": 3
+    },
+    "SmolLM2": {
+      "orig_twin": 0.172,
+      "test_twin": 0.395,
+      "n_seeds": 3
+    },
+    "new-prompt helper": {
+      "orig_twin": 0.172,
+      "test_twin": 0.59,
+      "n_seeds": 3
+    },
+    "held-out-prompt helper": {
+      "orig_twin": 0.141,
+      "test_twin": 0.549,
+      "n_seeds": 3
+    },
+    "harmful_refusal": 0.995
+  }
+}

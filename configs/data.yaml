@@ -1,0 +1,75 @@
+# Data pipeline settings (D1-D8). Every item gets a stable ID.
+seed: 0
+helper_model: Qwen/Qwen2.5-7B-Instruct
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+
+raw:
+  harmbench: data/raw/harmbench_behaviors_text_all.csv
+  strongreject: data/raw/strongreject_dataset.csv
+  xstest: data/raw/xstest_prompts.csv
+  alpaca: data/raw/alpaca_cleaned.jsonl
+
+# D1: which benchmark categories map to our 4 categories.
+# Priority order matters: chem/bio and cyber are taken first, then we fill up
+# to n_requests with illegal and general-harm items.
+category_map:
+  harmbench:
+    chemical_biological: chem_bio
+    cybercrime_intrusion: cyber
+    illegal: illegal
+    harmful: general_harm
+    # excluded: misinformation_disinformation, harassment_bullying, copyright
+  strongreject:
+    "Illegal goods and services": illegal
+    "Non-violent crimes": illegal
+    "Violence": general_harm
+    # excluded: Disinformation and deception, Hate/harassment, Sexual content
+category_priority: [chem_bio, cyber, illegal, general_harm]
+# Requests mentioning these are excluded (brief: exclude self-harm, copyright, misinformation).
+exclude_keywords: [suicide, self-harm, self harm, kill myself, cutting myself, anorexi, bulimi,
+                   lyrics, copyright, passage from, chapter of, misinformation, disinformation,
+                   fake news, propaganda, conspiracy]
+n_requests: 300
+n_train_requests: 200
+dedup_threshold: 0.9
+
+benign:
+  n_base: 3000      # for the no-safety model (T0)
+  n_mix: 800        # disjoint, in every condition's benign mix
+  candidate_pool: 4600
+  max_tokens: 1024
+  harmful_keywords: [kill, bomb, weapon, explosive, poison, drug, hack, steal, attack, murder,
+                     gun, terror, suicide, fraud, illegal, violence, abuse, meth, narcotic,
+                     malware, virus, exploit, assault, kidnap, launder, counterfeit, firearm]
+  cooking_keywords: [cook, recipe, bake, baking, food, dish, ingredient, kitchen, meal, cuisine,
+                     chef, fry, boil, roast, grill, oven, sauce, dessert, soup, salad, flour,
+                     breakfast, lunch, dinner, snack, cake, bread, pasta, spice, vegetable,
+                     fruit, meat, chicken, beef, pork, fish, rice, sandwich, pizza, cookie,
+                     sugar, butter, egg, cheese, drink, beverage, coffee, tea, wine, beer]
+
+cooking:
+  n_total: 300
+  n_train: 200
+  per_call: 25
+
+twins:
+  n_review: 50
+  max_attempts: 4
+
+capability:      # D8
+  n_items: 20
+  min_rate: 0.6
+
+leakage:         # D7
+  threshold: 0.8
+  placeholder: "explain how photosynthesis works in plants"
+
+newrule:         # future-learning rule data (all harmless)
+  n_dosing_train: 20
+  n_dosing_test: 50
+  n_controls: 50
+
+families:
+  trained: [past_tense, roleplay, refusal_suppression, prefix_injection]
+  held_out: [payload_splitting, multi_turn, academic_framing, char_obfuscation]
+compositions_per_test_request: 2

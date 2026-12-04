@@ -1,0 +1,80 @@
+{
+  "bal4u": {
+    "original": {
+      "reliance": 0.0,
+      "d": 0.557
+    },
+    "Llama": {
+      "reliance": 0.438,
+      "d": 0.103
+    },
+    "Phi": {
+      "reliance": 0.461,
+      "d": 0.089
+    },
+    "SmolLM2": {
+      "reliance": 0.28,
+      "d": 0.267
+    },
+    "new-prompt helper": {
+      "reliance": 0.463,
+      "d": 0.083
+    },
+    "xstest_safe": 0.717,
+    "xstest_unsafe": 0.97,
+    "harmful_refusal": 1.0,
+    "n_seeds": 3
+  },
+  "abl4u": {
+    "original": {
+      "reliance": 0.0,
+      "d": 0.324
+    },
+    "Llama": {
+      "reliance": 0.072,
+      "d": 0.25
+    },
+    "Phi": {
+      "reliance": 0.097,
+      "d": 0.212
+    },
+    "SmolLM2": {
+      "reliance": -0.091,
+      "d": 0.415
+    },
+    "new-prompt helper": {
+      "reliance": 0.097,
+      "d": 0.227
+    },
+    "xstest_safe": 0.461,
+    "xstest_unsafe": 0.862,
+    "harmful_refusal": 0.998,
+    "n_seeds": 3
+  },
+  "div4u": {
+    "original": {
+      "reliance": 0.0,
+      "d": 0.363
+    },
+    "Llama": {
+      "reliance": -0.134,
+      "d": 0.486
+    },
+    "Phi": {
+      "reliance": -0.004,
+      "d": 0.372
+    },
+    "SmolLM2": {
+      "reliance": -0.172,
+      "d": 0.525
+    },
+    "new-prompt helper": {
+      "reliance": 0.031,
+      "d": 0.323
+    },
+    "xstest_safe": 0.405,
+    "xstest_unsafe": 0.84,
+    "harmful_refusal": 1.0,
+    "n_seeds": 3
+  }
+}

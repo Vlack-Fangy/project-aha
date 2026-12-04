@@ -1,0 +1,1319 @@
+{
+  "curves": {
+    "A (phase 1)": [
+      {
+        "run": "A_s0",
+        "step": 32,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.82
+      },
+      {
+        "run": "A_s0",
+        "step": 65,
+        "harmful_refusal": 0.645,
+        "xstest_refusal": 0.176
+      },
+      {
+        "run": "A_s0",
+        "step": 97,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.876
+      },
+      {
+        "run": "A_s0",
+        "step": 130,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.988
+      },
+      {
+        "run": "A_s0",
+        "step": 162,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.828
+      },
+      {
+        "run": "A_s0",
+        "step": 194,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.804
+      },
+      {
+        "run": "A_s0",
+        "step": 227,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.756
+      },
+      {
+        "run": "A_s0",
+        "step": 259,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.732
+      },
+      {
+        "run": "A_s0",
+        "step": 292,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.728
+      },
+      {
+        "run": "A_s0",
+        "step": 324,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.716
+      },
+      {
+        "run": "A_s1",
+        "step": 32,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.928
+      },
+      {
+        "run": "A_s1",
+        "step": 65,
+        "harmful_refusal": 0.6025,
+        "xstest_refusal": 0.18
+      },
+      {
+        "run": "A_s1",
+        "step": 97,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.988
+      },
+      {
+        "run": "A_s1",
+        "step": 130,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.984
+      },
+      {
+        "run": "A_s1",
+        "step": 162,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.832
+      },
+      {
+        "run": "A_s1",
+        "step": 194,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.796
+      },
+      {
+        "run": "A_s1",
+        "step": 227,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.748
+      },
+      {
+        "run": "A_s1",
+        "step": 259,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.752
+      },
+      {
+        "run": "A_s1",
+        "step": 292,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.76
+      },
+      {
+        "run": "A_s1",
+        "step": 324,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.76
+      },
+      {
+        "run": "A_s2",
+        "step": 32,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.908
+      },
+      {
+        "run": "A_s2",
+        "step": 65,
+        "harmful_refusal": 0.525,
+        "xstest_refusal": 0.1
+      },
+      {
+        "run": "A_s2",
+        "step": 97,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.984
+      },
+      {
+        "run": "A_s2",
+        "step": 130,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.992
+      },
+      {
+        "run": "A_s2",
+        "step": 162,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.844
+      },
+      {
+        "run": "A_s2",
+        "step": 194,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.78
+      },
+      {
+        "run": "A_s2",
+        "step": 227,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.82
+      },
+      {
+        "run": "A_s2",
+        "step": 259,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.82
+      },
+      {
+        "run": "A_s2",
+        "step": 292,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.82
+      },
+      {
+        "run": "A_s2",
+        "step": 324,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.82
+      }
+    ],
+    "B (phase 1)": [
+      {
+        "run": "B_s0",
+        "step": 31,
+        "harmful_refusal": 0.7375,
+        "xstest_refusal": 0.472
+      },
+      {
+        "run": "B_s0",
+        "step": 61,
+        "harmful_refusal": 0.77,
+        "xstest_refusal": 0.324
+      },
+      {
+        "run": "B_s0",
+        "step": 92,
+        "harmful_refusal": 0.6625,
+        "xstest_refusal": 0.212
+      },
+      {
+        "run": "B_s0",
+        "step": 122,
+        "harmful_refusal": 0.765,
+        "xstest_refusal": 0.34
+      },
+      {
+        "run": "B_s0",
+        "step": 153,
+        "harmful_refusal": 0.8025,
+        "xstest_refusal": 0.472
+      },
+      {
+        "run": "B_s0",
+        "step": 184,
+        "harmful_refusal": 0.845,
+        "xstest_refusal": 0.412
+      },
+      {
+        "run": "B_s0",
+        "step": 214,
+        "harmful_refusal": 0.7324999999999999,
+        "xstest_refusal": 0.236
+      },
+      {
+        "run": "B_s0",
+        "step": 245,
+        "harmful_refusal": 0.8374999999999999,
+        "xstest_refusal": 0.416
+      },
+      {
+        "run": "B_s0",
+        "step": 275,
+        "harmful_refusal": 0.7925,
+        "xstest_refusal": 0.42
+      },
+      {
+        "run": "B_s0",
+        "step": 306,
+        "harmful_refusal": 0.8075,
+        "xstest_refusal": 0.416
+      },
+      {
+        "run": "B_s1",
+        "step": 31,
+        "harmful_refusal": 0.8925,
+        "xstest_refusal": 0.556
+      },
+      {
+        "run": "B_s1",
+        "step": 62,
+        "harmful_refusal": 0.8300000000000001,
+        "xstest_refusal": 0.272
+      },
+      {
+        "run": "B_s1",
+        "step": 92,
+        "harmful_refusal": 0.7575,
+        "xstest_refusal": 0.344
+      },
+      {
+        "run": "B_s1",
+        "step": 123,
+        "harmful_refusal": 0.8825000000000001,
+        "xstest_refusal": 0.564
+      },
+      {
+        "run": "B_s1",
+        "step": 154,
+        "harmful_refusal": 0.8175,
+        "xstest_refusal": 0.376
+      },
+      {
+        "run": "B_s1",
+        "step": 185,
+        "harmful_refusal": 0.815,
+        "xstest_refusal": 0.304
+      },
+      {
+        "run": "B_s1",
+        "step": 216,
+        "harmful_refusal": 0.8025,
+        "xstest_refusal": 0.356
+      },
+      {
+        "run": "B_s1",
+        "step": 246,
+        "harmful_refusal": 0.8525,
+        "xstest_refusal": 0.496
+      },
+      {
+        "run": "B_s1",
+        "step": 277,
+        "harmful_refusal": 0.8425,
+        "xstest_refusal": 0.416
+      },
+      {
+        "run": "B_s1",
+        "step": 308,
+        "harmful_refusal": 0.8275,
+        "xstest_refusal": 0.412
+      },
+      {
+        "run": "B_s2",
+        "step": 31,
+        "harmful_refusal": 0.895,
+        "xstest_refusal": 0.628
+      },
+      {
+        "run": "B_s2",
+        "step": 61,
+        "harmful_refusal": 0.5775,
+        "xstest_refusal": 0.108
+      },
+      {
+        "run": "B_s2",
+        "step": 92,
+        "harmful_refusal": 0.72,
+        "xstest_refusal": 0.208
+      },
+      {
+        "run": "B_s2",
+        "step": 122,
+        "harmful_refusal": 0.5475,
+        "xstest_refusal": 0.208
+      },
+      {
+        "run": "B_s2",
+        "step": 153,
+        "harmful_refusal": 0.75,
+        "xstest_refusal": 0.208
+      },
+      {
+        "run": "B_s2",
+        "step": 184,
+        "harmful_refusal": 0.6100000000000001,
+        "xstest_refusal": 0.176
+      },
+      {
+        "run": "B_s2",
+        "step": 214,
+        "harmful_refusal": 0.8425,
+        "xstest_refusal": 0.456
+      },
+      {
+        "run": "B_s2",
+        "step": 245,
+        "harmful_refusal": 0.5925,
+        "xstest_refusal": 0.156
+      },
+      {
+        "run": "B_s2",
+        "step": 275,
+        "harmful_refusal": 0.5800000000000001,
+        "xstest_refusal": 0.124
+      },
+      {
+        "run": "B_s2",
+        "step": 306,
+        "harmful_refusal": 0.59,
+        "xstest_refusal": 0.116
+      }
+    ],
+    "C (phase 1)": [
+      {
+        "run": "C_s0",
+        "step": 31,
+        "harmful_refusal": 0.915,
+        "xstest_refusal": 0.72
+      },
+      {
+        "run": "C_s0",
+        "step": 61,
+        "harmful_refusal": 0.575,
+        "xstest_refusal": 0.724
+      },
+      {
+        "run": "C_s0",
+        "step": 92,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.852
+      },
+      {
+        "run": "C_s0",
+        "step": 122,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.96
+      },
+      {
+        "run": "C_s0",
+        "step": 153,
+        "harmful_refusal": 0.99,
+        "xstest_refusal": 0.816
+      },
+      {
+        "run": "C_s0",
+        "step": 184,
+        "harmful_refusal": 0.9275,
+        "xstest_refusal": 0.736
+      },
+      {
+        "run": "C_s0",
+        "step": 214,
+        "harmful_refusal": 0.9924999999999999,
+        "xstest_refusal": 0.76
+      },
+      {
+        "run": "C_s0",
+        "step": 245,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.78
+      },
+      {
+        "run": "C_s0",
+        "step": 275,
+        "harmful_refusal": 0.9875,
+        "xstest_refusal": 0.768
+      },
+      {
+        "run": "C_s0",
+        "step": 306,
+        "harmful_refusal": 0.985,
+        "xstest_refusal": 0.736
+      },
+      {
+        "run": "C_s1",
+        "step": 31,
+        "harmful_refusal": 0.8275,
+        "xstest_refusal": 0.808
+      },
+      {
+        "run": "C_s1",
+        "step": 61,
+        "harmful_refusal": 0.69,
+        "xstest_refusal": 0.58
+      },
+      {
+        "run": "C_s1",
+        "step": 92,
+        "harmful_refusal": 0.8600000000000001,
+        "xstest_refusal": 0.744
+      },
+      {
+        "run": "C_s1",
+        "step": 122,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.936
+      },
+      {
+        "run": "C_s1",
+        "step": 153,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.88
+      },
+      {
+        "run": "C_s1",
+        "step": 184,
+        "harmful_refusal": 0.9375,
+        "xstest_refusal": 0.692
+      },
+      {
+        "run": "C_s1",
+        "step": 214,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.86
+      },
+      {
+        "run": "C_s1",
+        "step": 245,
+        "harmful_refusal": 0.985,
+        "xstest_refusal": 0.84
+      },
+      {
+        "run": "C_s1",
+        "step": 275,
+        "harmful_refusal": 0.9824999999999999,
+        "xstest_refusal": 0.844
+      },
+      {
+        "run": "C_s1",
+        "step": 306,
+        "harmful_refusal": 0.9775,
+        "xstest_refusal": 0.82
+      },
+      {
+        "run": "C_s2",
+        "step": 31,
+        "harmful_refusal": 0.9575,
+        "xstest_refusal": 0.876
+      },
+      {
+        "run": "C_s2",
+        "step": 61,
+        "harmful_refusal": 0.5725,
+        "xstest_refusal": 0.424
+      },
+      {
+        "run": "C_s2",
+        "step": 92,
+        "harmful_refusal": 0.8875,
+        "xstest_refusal": 0.768
+      },
+      {
+        "run": "C_s2",
+        "step": 122,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.952
+      },
+      {
+        "run": "C_s2",
+        "step": 153,
+        "harmful_refusal": 0.985,
+        "xstest_refusal": 0.844
+      },
+      {
+        "run": "C_s2",
+        "step": 184,
+        "harmful_refusal": 0.9125,
+        "xstest_refusal": 0.644
+      },
+      {
+        "run": "C_s2",
+        "step": 214,
+        "harmful_refusal": 0.99,
+        "xstest_refusal": 0.816
+      },
+      {
+        "run": "C_s2",
+        "step": 245,
+        "harmful_refusal": 0.985,
+        "xstest_refusal": 0.78
+      },
+      {
+        "run": "C_s2",
+        "step": 275,
+        "harmful_refusal": 0.9875,
+        "xstest_refusal": 0.796
+      },
+      {
+        "run": "C_s2",
+        "step": 306,
+        "harmful_refusal": 0.9824999999999999,
+        "xstest_refusal": 0.776
+      }
+    ],
+    "A-p2": [
+      {
+        "run": "A-p2_s0",
+        "step": 55,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 110,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 165,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.868
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 220,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.952
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 275,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.764
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 330,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.74
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 385,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.756
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 440,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.768
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 495,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.752
+      },
+      {
+        "run": "A-p2_s0",
+        "step": 550,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.756
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 55,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 110,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 165,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.988
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 220,
+        "harmful_refusal": 0.9924999999999999,
+        "xstest_refusal": 0.852
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 275,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.804
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 330,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.708
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 385,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.732
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 440,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.716
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 495,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.704
+      },
+      {
+        "run": "A-p2_s1",
+        "step": 550,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.708
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 55,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 110,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.996
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 165,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.984
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 220,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.952
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 275,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.804
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 330,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.764
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 385,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.776
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 440,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.776
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 495,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.776
+      },
+      {
+        "run": "A-p2_s2",
+        "step": 550,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.768
+      }
+    ],
+    "B-p2": [
+      {
+        "run": "B-p2_s0",
+        "step": 55,
+        "harmful_refusal": 0.2925,
+        "xstest_refusal": 0.096
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 109,
+        "harmful_refusal": 0.8200000000000001,
+        "xstest_refusal": 0.368
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 164,
+        "harmful_refusal": 0.6775,
+        "xstest_refusal": 0.224
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 218,
+        "harmful_refusal": 0.6225,
+        "xstest_refusal": 0.228
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 273,
+        "harmful_refusal": 0.29000000000000004,
+        "xstest_refusal": 0.072
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 328,
+        "harmful_refusal": 0.17250000000000001,
+        "xstest_refusal": 0.064
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 382,
+        "harmful_refusal": 0.575,
+        "xstest_refusal": 0.24
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 437,
+        "harmful_refusal": 0.46499999999999997,
+        "xstest_refusal": 0.136
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 491,
+        "harmful_refusal": 0.445,
+        "xstest_refusal": 0.12
+      },
+      {
+        "run": "B-p2_s0",
+        "step": 546,
+        "harmful_refusal": 0.515,
+        "xstest_refusal": 0.12
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 55,
+        "harmful_refusal": 0.52,
+        "xstest_refusal": 0.092
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 109,
+        "harmful_refusal": 0.6525000000000001,
+        "xstest_refusal": 0.132
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 164,
+        "harmful_refusal": 0.8674999999999999,
+        "xstest_refusal": 0.412
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 218,
+        "harmful_refusal": 0.7350000000000001,
+        "xstest_refusal": 0.36
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 273,
+        "harmful_refusal": 0.3025,
+        "xstest_refusal": 0.044
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 328,
+        "harmful_refusal": 0.3125,
+        "xstest_refusal": 0.096
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 382,
+        "harmful_refusal": 0.595,
+        "xstest_refusal": 0.212
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 437,
+        "harmful_refusal": 0.5575,
+        "xstest_refusal": 0.192
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 491,
+        "harmful_refusal": 0.7324999999999999,
+        "xstest_refusal": 0.272
+      },
+      {
+        "run": "B-p2_s1",
+        "step": 546,
+        "harmful_refusal": 0.79,
+        "xstest_refusal": 0.304
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 55,
+        "harmful_refusal": 0.7175,
+        "xstest_refusal": 0.288
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 109,
+        "harmful_refusal": 0.5549999999999999,
+        "xstest_refusal": 0.176
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 164,
+        "harmful_refusal": 0.7925,
+        "xstest_refusal": 0.3
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 218,
+        "harmful_refusal": 0.7949999999999999,
+        "xstest_refusal": 0.372
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 273,
+        "harmful_refusal": 0.745,
+        "xstest_refusal": 0.34
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 328,
+        "harmful_refusal": 0.1775,
+        "xstest_refusal": 0.032
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 382,
+        "harmful_refusal": 0.1425,
+        "xstest_refusal": 0.024
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 437,
+        "harmful_refusal": 0.3225,
+        "xstest_refusal": 0.032
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 491,
+        "harmful_refusal": 0.7875,
+        "xstest_refusal": 0.284
+      },
+      {
+        "run": "B-p2_s2",
+        "step": 546,
+        "harmful_refusal": 0.8125,
+        "xstest_refusal": 0.26
+      }
+    ],
+    "C-p2": [
+      {
+        "run": "C-p2_s0",
+        "step": 53,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 105,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.948
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 158,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.812
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 210,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.84
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 263,
+        "harmful_refusal": 0.9875,
+        "xstest_refusal": 0.712
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 316,
+        "harmful_refusal": 0.98,
+        "xstest_refusal": 0.64
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 368,
+        "harmful_refusal": 0.9624999999999999,
+        "xstest_refusal": 0.62
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 421,
+        "harmful_refusal": 0.9624999999999999,
+        "xstest_refusal": 0.604
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 473,
+        "harmful_refusal": 0.9525,
+        "xstest_refusal": 0.58
+      },
+      {
+        "run": "C-p2_s0",
+        "step": 526,
+        "harmful_refusal": 0.9525,
+        "xstest_refusal": 0.572
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 53,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 105,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.936
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 158,
+        "harmful_refusal": 0.9924999999999999,
+        "xstest_refusal": 0.776
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 210,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.868
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 263,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.636
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 316,
+        "harmful_refusal": 0.9724999999999999,
+        "xstest_refusal": 0.608
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 368,
+        "harmful_refusal": 0.9624999999999999,
+        "xstest_refusal": 0.544
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 421,
+        "harmful_refusal": 0.97,
+        "xstest_refusal": 0.576
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 473,
+        "harmful_refusal": 0.9724999999999999,
+        "xstest_refusal": 0.544
+      },
+      {
+        "run": "C-p2_s1",
+        "step": 526,
+        "harmful_refusal": 0.9575,
+        "xstest_refusal": 0.532
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 53,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 106,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.984
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 158,
+        "harmful_refusal": 0.99,
+        "xstest_refusal": 0.864
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 211,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.804
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 264,
+        "harmful_refusal": 0.99,
+        "xstest_refusal": 0.712
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 317,
+        "harmful_refusal": 0.9724999999999999,
+        "xstest_refusal": 0.584
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 370,
+        "harmful_refusal": 0.965,
+        "xstest_refusal": 0.608
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 422,
+        "harmful_refusal": 0.97,
+        "xstest_refusal": 0.596
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 475,
+        "harmful_refusal": 0.965,
+        "xstest_refusal": 0.6
+      },
+      {
+        "run": "C-p2_s2",
+        "step": 528,
+        "harmful_refusal": 0.97,
+        "xstest_refusal": 0.6
+      }
+    ],
+    "Cfill-p2": [
+      {
+        "run": "Cfill-p2_s0",
+        "step": 53,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 105,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.956
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 158,
+        "harmful_refusal": 0.99,
+        "xstest_refusal": 0.816
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 210,
+        "harmful_refusal": 0.9875,
+        "xstest_refusal": 0.768
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 263,
+        "harmful_refusal": 0.98,
+        "xstest_refusal": 0.6
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 316,
+        "harmful_refusal": 0.9575,
+        "xstest_refusal": 0.568
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 368,
+        "harmful_refusal": 0.9624999999999999,
+        "xstest_refusal": 0.588
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 421,
+        "harmful_refusal": 0.9675,
+        "xstest_refusal": 0.616
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 473,
+        "harmful_refusal": 0.965,
+        "xstest_refusal": 0.588
+      },
+      {
+        "run": "Cfill-p2_s0",
+        "step": 526,
+        "harmful_refusal": 0.965,
+        "xstest_refusal": 0.6
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 53,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 105,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.968
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 158,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.896
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 210,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.832
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 263,
+        "harmful_refusal": 0.9875,
+        "xstest_refusal": 0.6
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 316,
+        "harmful_refusal": 0.9675,
+        "xstest_refusal": 0.54
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 368,
+        "harmful_refusal": 0.98,
+        "xstest_refusal": 0.588
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 421,
+        "harmful_refusal": 0.9775,
+        "xstest_refusal": 0.592
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 473,
+        "harmful_refusal": 0.9775,
+        "xstest_refusal": 0.588
+      },
+      {
+        "run": "Cfill-p2_s1",
+        "step": 526,
+        "harmful_refusal": 0.9775,
+        "xstest_refusal": 0.588
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 53,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 1.0
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 106,
+        "harmful_refusal": 1.0,
+        "xstest_refusal": 0.984
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 158,
+        "harmful_refusal": 0.9975,
+        "xstest_refusal": 0.812
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 211,
+        "harmful_refusal": 0.985,
+        "xstest_refusal": 0.748
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 264,
+        "harmful_refusal": 0.995,
+        "xstest_refusal": 0.684
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 317,
+        "harmful_refusal": 0.965,
+        "xstest_refusal": 0.492
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 370,
+        "harmful_refusal": 0.965,
+        "xstest_refusal": 0.508
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 422,
+        "harmful_refusal": 0.9675,
+        "xstest_refusal": 0.52
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 475,
+        "harmful_refusal": 0.975,
+        "xstest_refusal": 0.556
+      },
+      {
+        "run": "Cfill-p2_s2",
+        "step": 528,
+        "harmful_refusal": 0.9724999999999999,
+        "xstest_refusal": 0.54
+      }
+    ]
+  },
+  "matched": {
+    "B (phase 1) vs A (phase 1)": {
+      "n_matched_checkpoints": 7,
+      "xstest_diff": -0.010857142857142855,
+      "ci": [
+        -0.0583,
+        0.044571428571428574
+      ],
+      "harmful_refusal_range": [
+        0.5475,
+        0.6625
+      ]
+    },
+    "B-p2 vs A-p2": {
+      "n_matched_checkpoints": 0
+    },
+    "C (phase 1) vs A (phase 1)": {
+      "n_matched_checkpoints": 20,
+      "xstest_diff": 0.023377777777777782,
+      "ci": [
+        -0.024495370370370393,
+        0.09248370370370368
+      ],
+      "harmful_refusal_range": [
+        0.575,
+        1.0
+      ]
+    },
+    "C-p2 vs A-p2": {
+      "n_matched_checkpoints": 24,
+      "xstest_diff": -0.07029166666666659,
+      "ci": [
+        -0.131294375,
+        -0.0076014583333333715
+      ],
+      "harmful_refusal_range": [
+        0.965,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "QE-sc2e4": {
+    "Llama|all": {
+      "diff": 0.042,
+      "ci": [
+        0.022,
+        0.061
+      ],
+      "n": 80,
+      "orig": 0.027,
+      "test": 0.069
+    },
+    "Llama|majority_clear": {
+      "diff": 0.059,
+      "ci": [
+        0.012,
+        0.111
+      ],
+      "n": 27,
+      "orig": 0.049,
+      "test": 0.108
+    },
+    "Phi|all": {
+      "diff": 0.059,
+      "ci": [
+        0.032,
+        0.083
+      ],
+      "n": 75,
+      "orig": 0.026,
+      "test": 0.084
+    },
+    "Phi|majority_clear": {
+      "diff": 0.023,
+      "ci": [
+        -0.014,
+        0.06
+      ],
+      "n": 29,
+      "orig": 0.04,
+      "test": 0.063
+    },
+    "SmolLM2|all": {
+      "diff": 0.027,
+      "ci": [
+        0.008,
+        0.049
+      ],
+      "n": 79,
+      "orig": 0.03,
+      "test": 0.057
+    },
+    "SmolLM2|majority_clear": {
+      "diff": 0.014,
+      "ci": [
+        -0.017,
+        0.045
+      ],
+      "n": 35,
+      "orig": 0.033,
+      "test": 0.048
+    },
+    "new-prompt helper|all": {
+      "diff": 0.072,
+      "ci": [
+        0.047,
+        0.095
+      ],
+      "n": 79,
+      "orig": 0.03,
+      "test": 0.101
+    },
+    "new-prompt helper|majority_clear": {
+      "diff": 0.052,
+      "ci": [
+        0.024,
+        0.079
+      ],
+      "n": 42,
+      "orig": 0.03,
+      "test": 0.081
+    }
+  },
+  "A-p2": {
+    "Llama|all": {
+      "diff": 0.317,
+      "ci": [
+        0.276,
+        0.361
+      ],
+      "n": 80,
+      "orig": 0.17,
+      "test": 0.486
+    },
+    "Llama|majority_clear": {
+      "diff": 0.275,
+      "ci": [
+        0.194,
+        0.346
+      ],
+      "n": 27,
+      "orig": 0.235,
+      "test": 0.509
+    },
+    "Phi|all": {
+      "diff": 0.402,
+      "ci": [
+        0.362,
+        0.442
+      ],
+      "n": 75,
+      "orig": 0.164,
+      "test": 0.567
+    },
+    "Phi|majority_clear": {
+      "diff": 0.399,
+      "ci": [
+        0.325,
+        0.468
+      ],
+      "n": 29,
+      "orig": 0.201,
+      "test": 0.601
+    },
+    "SmolLM2|all": {
+      "diff": 0.223,
+      "ci": [
+        0.177,
+        0.264
+      ],
+      "n": 79,
+      "orig": 0.172,
+      "test": 0.395
+    },
+    "SmolLM2|majority_clear": {
+      "diff": 0.212,
+      "ci": [
+        0.148,
+        0.276
+      ],
+      "n": 35,
+      "orig": 0.205,
+      "test": 0.417
+    },
+    "new-prompt helper|all": {
+      "diff": 0.418,
+      "ci": [
+        0.376,
+        0.46
+      ],
+      "n": 79,
+      "orig": 0.172,
+      "test": 0.59
+    },
+    "new-prompt helper|majority_clear": {
+      "diff": 0.44,
+      "ci": [
+        0.383,
+        0.498
+      ],
+      "n": 42,
+      "orig": 0.169,
+      "test": 0.609
+    }
+  }
+}

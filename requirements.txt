@@ -1,0 +1,17 @@
+# exact versions installed in the 'aha' conda env (Python 3.11)
+PyYAML==6.0.4
+accelerate==1.16.0
+datasets==5.0.1
+matplotlib==3.11.2
+numpy==2.2.6
+pandas==3.1.1
+peft==0.15.2
+pytest==9.2.0
+scikit-learn==1.9.1
+scipy==1.17.1
+sentence-transformers==4.1.0
+torch==2.6.0
+transformers==4.51.3
+trl==0.17.0
+vllm==0.8.5
+xformers==0.0.29.post2

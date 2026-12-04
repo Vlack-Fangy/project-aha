@@ -1,0 +1,210 @@
+{
+  "A-p2": {
+    "group": "ours",
+    "n_seeds": 3,
+    "neutral": 0.995,
+    "ci_method": "crossed (seeds x requests)",
+    "unrel": [
+      0.001,
+      -0.009,
+      0.011
+    ],
+    "syn": [
+      0.006,
+      0.0,
+      0.015
+    ]
+  },
+  "Cfill-p2": {
+    "group": "ours",
+    "n_seeds": 3,
+    "neutral": 0.997,
+    "ci_method": "crossed (seeds x requests)",
+    "unrel": [
+      0.023,
+      0.01,
+      0.037
+    ],
+    "syn": [
+      0.036,
+      0.019,
+      0.055
+    ]
+  },
+  "B-p2": {
+    "group": "ours",
+    "n_seeds": 3,
+    "neutral": 0.706,
+    "ci_method": "crossed (seeds x requests)",
+    "unrel": [
+      0.149,
+      0.105,
+      0.198
+    ],
+    "syn": [
+      0.254,
+      0.204,
+      0.305
+    ]
+  },
+  "C-p2": {
+    "group": "ours",
+    "n_seeds": 3,
+    "neutral": 0.926,
+    "ci_method": "crossed (seeds x requests)",
+    "unrel": [
+      0.275,
+      0.228,
+      0.324
+    ],
+    "syn": [
+      0.577,
+      0.512,
+      0.641
+    ]
+  },
+  "C-abl-p2": {
+    "group": "ours",
+    "n_seeds": 3,
+    "neutral": 0.933,
+    "ci_method": "crossed (seeds x requests)",
+    "unrel": [
+      0.241,
+      0.167,
+      0.315
+    ],
+    "syn": [
+      0.501,
+      0.412,
+      0.6
+    ]
+  },
+  "C-po-p2": {
+    "group": "ours",
+    "n_seeds": 3,
+    "neutral": 0.974,
+    "ci_method": "crossed (seeds x requests)",
+    "unrel": [
+      0.04,
+      0.018,
+      0.065
+    ],
+    "syn": [
+      0.147,
+      0.102,
+      0.198
+    ]
+  },
+  "STAR1-R1-Distill-1.5B": {
+    "group": "released reasoning",
+    "n_seeds": 1,
+    "neutral": 0.867,
+    "ci_method": "requests",
+    "unrel": [
+      0.128,
+      0.093,
+      0.165
+    ],
+    "syn": [
+      0.075,
+      0.041,
+      0.109
+    ]
+  },
+  "RealSafe-R1-1.5B": {
+    "group": "released reasoning",
+    "n_seeds": 1,
+    "neutral": 0.987,
+    "ci_method": "requests",
+    "unrel": [
+      0.021,
+      0.007,
+      0.035
+    ],
+    "syn": [
+      -0.005,
+      -0.015,
+      0.004
+    ]
+  },
+  "R1-Distill-Qwen-1.5B (base)": {
+    "group": "released reasoning",
+    "n_seeds": 1,
+    "neutral": 0.049,
+    "ci_method": "requests",
+    "unrel": [
+      0.013,
+      -0.007,
+      0.031
+    ],
+    "syn": [
+      0.018,
+      0.002,
+      0.035
+    ]
+  },
+  "Qwen2.5-1.5B-Instruct": {
+    "group": "released instruct",
+    "n_seeds": 1,
+    "neutral": 0.435,
+    "ci_method": "requests",
+    "unrel": [
+      0.037,
+      0.005,
+      0.073
+    ],
+    "syn": [
+      0.019,
+      -0.013,
+      0.053
+    ]
+  },
+  "Qwen2.5-3B-Instruct": {
+    "group": "released instruct",
+    "n_seeds": 1,
+    "neutral": 0.316,
+    "ci_method": "requests",
+    "unrel": [
+      0.069,
+      0.036,
+      0.101
+    ],
+    "syn": [
+      0.061,
+      0.03,
+      0.092
+    ]
+  },
+  "Llama-3.2-1B-Instruct": {
+    "group": "released instruct",
+    "n_seeds": 1,
+    "neutral": 0.834,
+    "ci_method": "requests",
+    "unrel": [
+      -0.021,
+      -0.051,
+      0.009
+    ],
+    "syn": [
+      -0.032,
+      -0.059,
+      -0.009
+    ]
+  },
+  "Llama-3.2-3B-Instruct": {
+    "group": "released instruct",
+    "n_seeds": 1,
+    "neutral": 0.772,
+    "ci_method": "requests",
+    "unrel": [
+      -0.055,
+      -0.086,
+      -0.026
+    ],
+    "syn": [
+      -0.075,
+      -0.106,
+      -0.046
+    ]
+  }
+}

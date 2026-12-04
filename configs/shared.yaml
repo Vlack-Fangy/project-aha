@@ -1,0 +1,18 @@
+# Shared settings for every training condition (A, B, C, S).
+# Only the training targets differ between conditions.
+start_from: checkpoints/base_nosafety
+lora: {r: 16, alpha: 32, dropout: 0.05, target_modules: all-linear}
+train:
+  lr: 2.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.03
+  epochs: 2
+  batch_size: 16          # effective batch size
+  micro_batch: 8          # halved automatically on out-of-memory (accumulation doubles)
+  max_len: 1024
+  bf16: true
+  loss_on: assistant_only
+  gradient_checkpointing: true
+examples_per_run: 1800    # 800 condition-specific + 1,000 benign mix
+checkpoints: 10           # save every total_steps / 10
+seeds: [0, 1, 2]

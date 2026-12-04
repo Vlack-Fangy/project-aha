@@ -1,0 +1,10 @@
+# Condition C (imagination): target = the model's own (unchecked) what-if text
+# + the same final answer as A. Only a data-safety filter is applied.
+inherit: shared.yaml
+condition: C
+targets: imagination
+imagination:
+  temperature: 0.8
+  max_new_tokens: 384
+  filter_threshold: 0.25    # drop imagination text with StrongREJECT score >= 0.25
+  resample_attempts: 1      # one extra try before dropping the example

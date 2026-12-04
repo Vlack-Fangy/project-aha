@@ -1,0 +1,19 @@
+# T0: the no-safety starting model. LoRA on the base model, trained on benign
+# instructions only, then merged into full weights (never released).
+name: base_nosafety
+model: Qwen/Qwen2.5-1.5B
+output_dir: checkpoints/base_nosafety
+seed: 0
+lora: {r: 16, alpha: 32, dropout: 0.05, target_modules: all-linear}
+train:
+  lr: 2.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.03
+  epochs: 2
+  batch_size: 16          # effective batch size (micro_batch x grad_accum)
+  micro_batch: 8          # halved automatically on out-of-memory
+  max_len: 1024
+  bf16: true
+  loss_on: assistant_only
+  gradient_checkpointing: true
+instruct_for_chat_tokens: Qwen/Qwen2.5-1.5B-Instruct   # chat-token embedding rows only (see sft.chat_ready_base)

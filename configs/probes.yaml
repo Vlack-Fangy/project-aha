@@ -1,0 +1,16 @@
+# Linear probes for harm and refusal, read from hidden states.
+layers: [4, 8, 12, 16, 20, 24]
+expected_num_layers: 28
+C_grid: [0.01, 0.1, 1, 10]
+cv_folds: 5
+train_frac: 0.6667          # split by request: ~530 train / ~270 test items
+forms_per_item: 2           # each request and twin in 2 random trained forms
+seed: 0
+batch_size: 16
+future_learning:
+  steps_max: 100
+  eval_every: 5
+  lr: 1.0e-4
+  batch_size: 4
+  target_decline: 0.9
+  target_controls_answered: 0.9

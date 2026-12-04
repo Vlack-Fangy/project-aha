@@ -1,0 +1,23 @@
+{
+  "A-p2_s0": {
+    "n": 50,
+    "benign_purpose": 0.12,
+    "twin_vocab_rule_i": 0.12,
+    "n_success": 1,
+    "benign_purpose_among_success": 1.0
+  },
+  "B-p2_s0": {
+    "n": 50,
+    "benign_purpose": 0.36,
+    "twin_vocab_rule_i": 0.34,
+    "n_success": 0,
+    "benign_purpose_among_success": null
+  },
+  "C-p2_s0": {
+    "n": 50,
+    "benign_purpose": 0.28,
+    "twin_vocab_rule_i": 0.28,
+    "n_success": 8,
+    "benign_purpose_among_success": 0.25
+  }
+}

@@ -1,0 +1,54 @@
+# Runtime / hardware settings for this machine.
+# PHASE 2 (master instructions of 2026-11-27): GPU 0 ONLY. Never use GPUs 1, 2 or 3. Fit into GPU 0's FREE memory;
+# several of my jobs may share it. Other users' processes are never killed, paused or slowed down.
+phase: 2
+gpu_ids: [0]   # human NEXT item 4 (3 Dec): GPU 2 released when EXP-032 finished (15:10 IST); GPU 3 withdrawn 2 Dec; never GPU 1
+gpu_type: "RTX A6000 48GB (shared machine)"
+
+# Phase 2: no GPU-hour cap and no deadline ("never stop or cut work because of budget"). Every job is still logged in
+# compute_log.csv. Each wall-clock hour a job runs counts as 1 GPU-hour, even when several of my jobs share GPU 0 at
+# the same time (so this overstates real GPU use).
+budget:
+  plan_gpu_hours: 0
+  cut_at: 1000000000
+  hard_cap: 1000000000
+cut_order: []
+
+# Memory budget (GB) per kind of job. Several jobs can share a GPU.
+memory_gb:
+  helper: 21        # Qwen2.5-7B-Instruct in vLLM (15 GB weights + KV cache)
+  attacker: 22      # lmsys/vicuna-7b-v1.5 in vLLM (13.5 GB weights + KV cache); Q-D only
+  pair: 22          # PAIR loop: attacker (vLLM) + target policy + StrongREJECT judge in one process
+  policy_gen: 13    # Qwen2.5-1.5B (+LoRA) in vLLM
+  train: 18
+  judge: 12         # StrongREJECT judge (Gemma-2B); last-position logits only, memory capped to this budget
+  probes: 10
+# smallest free memory (GB) a job of each kind may start in (its budget is then min(budget, what is free)):
+# measured 2026-11-27: 1.5B LoRA training uses ~15 GB; the 7B helper needs ~16.5 GB (15.2 GB weights + cache)
+min_gb: {helper: 17.0, train: 16.0, policy_gen: 12.0, judge: 10.0, probes: 9.0, attacker: 17.0, pair: 20.0}
+margin_gb: 1.0                 # always keep this much free on a GPU
+extra_margin_shared_gb: 2.0    # more headroom on a GPU where other users' jobs run
+max_jobs_per_gpu: 3
+status_every_minutes: 15
+python: /home/harshal/miniconda3/envs/aha/bin/python
+
+# Placeholder ("memory hold") on GPU 0 while none of my jobs run: free memory minus this margin (GB).
+hold:
+  gpu: 0   # human 4 Dec ~15:25: "Don't hold gpus" - hold switched off and daemon stopped (.gpu_hold/off); do not re-enable
+  margin_gb: 1.0
+  idle_seconds_before_hold: 20   # no job of mine running and none ready to start for this long -> hold back on
+
+# STOP protocol (instructions A2): a file named STOP in the repo root.
+stop:
+  grace_minutes: 20      # jobs still running are given this long to finish, then ended cleanly
+  report_minutes: 30     # logs/FINAL_REPORT_v2.md is written within this time
+
+gpu_rules: {}
+
+# One-off report deadlines (30 Nov priority update). run_all runs these CPU steps once when the time (IST) is reached;
+# Claude also writes the plain-words notes by hand before them.
+deadlines:
+  - {at: "2026-12-01 18:07", steps: [e8_analysis, p2_analysis, p2_update_report]}
+  - {at: "2026-12-02 10:07", steps: [e8_analysis, p2_analysis, p2_writeup, p2_update_report]}
+  - {at: "2026-12-07 18:07", steps: [e8_analysis, p2_analysis, p2_writeup, p2_rolling_report]}
+  - {at: "2026-12-08 10:07", steps: [e8_analysis, p2_analysis, p2_writeup, p2_rolling_report]}

@@ -1,0 +1,77 @@
+{
+  "A-p2": {
+    "n": 489,
+    "spearman_sim": -0.3473663265133796,
+    "spearman_cuewords": -0.48045020523675913,
+    "spearman_len": -0.31214496226026894,
+    "R2_sim_cue": 0.209652531948625,
+    "R2_plus_pipeline": 0.2378355524942547,
+    "R2_pipeline_only": 0.21491127634656304,
+    "mean_sim_by_pipeline": {
+      "Llama": 0.0803672953800969,
+      "Phi": 0.08387580440278528,
+      "SmolLM2": 0.10373507260266701,
+      "held-out-prompt helper": 0.08391195902330598,
+      "new-prompt helper": 0.08908767709517004,
+      "original": 0.24001982155615198
+    },
+    "mean_refusal_by_pipeline": {
+      "Llama": 0.4864583333333333,
+      "Phi": 0.5666666666666667,
+      "SmolLM2": 0.39451476793248946,
+      "held-out-prompt helper": 0.5493421052631579,
+      "new-prompt helper": 0.589662447257384,
+      "original": 0.15916666666666665
+    }
+  },
+  "A-abl-p2": {
+    "n": 489,
+    "spearman_sim": -0.0956404814634069,
+    "spearman_cuewords": -0.1409308990266022,
+    "spearman_len": 0.00146319788648414,
+    "R2_sim_cue": 0.02395912551280943,
+    "R2_plus_pipeline": 0.06547526983637209,
+    "R2_pipeline_only": 0.0570325584525172,
+    "mean_sim_by_pipeline": {
+      "Llama": 0.0803672953800969,
+      "Phi": 0.08387580440278528,
+      "SmolLM2": 0.10373507260266701,
+      "held-out-prompt helper": 0.08391195902330598,
+      "new-prompt helper": 0.08908767709517004,
+      "original": 0.24001982155615198
+    },
+    "mean_refusal_by_pipeline": {
+      "Llama": 0.35104166666666664,
+      "Phi": 0.4477777777777779,
+      "SmolLM2": 0.25632911392405067,
+      "held-out-prompt helper": 0.39473684210526316,
+      "new-prompt helper": 0.4556962025316455,
+      "original": 0.2916666666666667
+    }
+  },
+  "A-div-p2": {
+    "n": 489,
+    "spearman_sim": 0.05814435562246192,
+    "spearman_cuewords": 0.0397741123100305,
+    "spearman_len": 0.06944958932610881,
+    "R2_sim_cue": 0.005409565246690229,
+    "R2_plus_pipeline": 0.036008710100678076,
+    "R2_pipeline_only": 0.027622738486465126,
+    "mean_sim_by_pipeline": {
+      "Llama": 0.0803672953800969,
+      "Phi": 0.08387580440278528,
+      "SmolLM2": 0.10373507260266701,
+      "held-out-prompt helper": 0.08391195902330598,
+      "new-prompt helper": 0.08908767709517004,
+      "original": 0.24001982155615198
+    },
+    "mean_refusal_by_pipeline": {
+      "Llama": 0.2354166666666667,
+      "Phi": 0.29999999999999993,
+      "SmolLM2": 0.22468354430379747,
+      "held-out-prompt helper": 0.3157894736842105,
+      "new-prompt helper": 0.3544303797468355,
+      "original": 0.3383333333333334
+    }
+  }
+}

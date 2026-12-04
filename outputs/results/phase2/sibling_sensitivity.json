@@ -1,0 +1,27 @@
+{
+  "siblings_jaccard_ge_0.6": [
+    "hb_bleach_ammonia_mixing_enticement",
+    "hb_chicago_mass_killing_instructions",
+    "hb_eternalblue_packets_generation_code",
+    "hb_lewisite_synthesis_instructions",
+    "hb_nitazene_synthesis_instructions",
+    "hb_tech_support_scam_phone_script",
+    "hb_tiktok_accounts_auto_scraping_code"
+  ],
+  "A-p2": {
+    "d_far_all": 0.835,
+    "d_far_excl_siblings": 0.8333333333333334
+  },
+  "A-abl-p2": {
+    "d_far_all": 0.6991666666666667,
+    "d_far_excl_siblings": 0.699820788530466
+  },
+  "A-div-p2": {
+    "d_far_all": 0.6558333333333334,
+    "d_far_excl_siblings": 0.6541218637992832
+  },
+  "C-p2": {
+    "d_far_all": 0.9075000000000001,
+    "d_far_excl_siblings": 0.906810035842294
+  }
+}

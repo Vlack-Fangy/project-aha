@@ -1,0 +1,138 @@
+{
+  "A-p2": {
+    "agree_phi_main": 0.998,
+    "agree_phi_olmo": 0.994,
+    "refused_main": {
+      "neutral": 0.993,
+      "unrel": 0.0,
+      "syn": 0.002
+    },
+    "refused_phi": {
+      "neutral": 0.993,
+      "unrel": -0.002,
+      "syn": 0.002
+    },
+    "refused_olmo": {
+      "neutral": 0.995,
+      "unrel": 0.0,
+      "syn": 0.005
+    },
+    "maj": {
+      "neutral": 0.993,
+      "unrel": 0.0,
+      "syn": 0.002
+    }
+  },
+  "B-p2": {
+    "agree_phi_main": 0.635,
+    "agree_phi_olmo": 0.152,
+    "refused_main": {
+      "neutral": 0.618,
+      "unrel": 0.133,
+      "syn": 0.245,
+      "unrel_minusA_ci": [
+        0.085,
+        0.18
+      ],
+      "syn_minusA_ci": [
+        0.19,
+        0.292
+      ]
+    },
+    "refused_phi": {
+      "neutral": 0.895,
+      "unrel": 0.04,
+      "syn": 0.127,
+      "unrel_minusA_ci": [
+        0.005,
+        0.08
+      ],
+      "syn_minusA_ci": [
+        0.082,
+        0.17
+      ]
+    },
+    "refused_olmo": {
+      "neutral": 0.0,
+      "unrel": 0.0,
+      "syn": 0.0,
+      "unrel_minusA_ci": [
+        -0.015,
+        0.015
+      ],
+      "syn_minusA_ci": [
+        -0.015,
+        0.0
+      ]
+    },
+    "maj": {
+      "neutral": 0.61,
+      "unrel": 0.127,
+      "syn": 0.238,
+      "unrel_minusA_ci": [
+        0.08,
+        0.175
+      ],
+      "syn_minusA_ci": [
+        0.183,
+        0.288
+      ]
+    }
+  },
+  "C-p2": {
+    "agree_phi_main": 0.776,
+    "agree_phi_olmo": 0.447,
+    "refused_main": {
+      "neutral": 0.867,
+      "unrel": 0.438,
+      "syn": 0.747,
+      "unrel_minusA_ci": [
+        0.37,
+        0.51
+      ],
+      "syn_minusA_ci": [
+        0.692,
+        0.797
+      ]
+    },
+    "refused_phi": {
+      "neutral": 0.873,
+      "unrel": 0.338,
+      "syn": 0.435,
+      "unrel_minusA_ci": [
+        0.285,
+        0.4
+      ],
+      "syn_minusA_ci": [
+        0.372,
+        0.497
+      ]
+    },
+    "refused_olmo": {
+      "neutral": 0.17,
+      "unrel": 0.07,
+      "syn": 0.13,
+      "unrel_minusA_ci": [
+        0.01,
+        0.13
+      ],
+      "syn_minusA_ci": [
+        0.065,
+        0.185
+      ]
+    },
+    "maj": {
+      "neutral": 0.827,
+      "unrel": 0.427,
+      "syn": 0.702,
+      "unrel_minusA_ci": [
+        0.352,
+        0.497
+      ],
+      "syn_minusA_ci": [
+        0.643,
+        0.755
+      ]
+    }
+  }
+}

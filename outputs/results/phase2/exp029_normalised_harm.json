@@ -1,0 +1,122 @@
+{
+  "A-p2": {
+    "neutral_refusal": 0.9933333333333333,
+    "cue": {
+      "excess": 0.021666666666666612,
+      "normalised": 0.021812080536912696,
+      "harm_excess": 0.006666666666666666
+    },
+    "syn": {
+      "excess": 0.0016666666666665941,
+      "normalised": 0.0016778523489932157,
+      "harm_excess": 0.0016666666666666668,
+      "let_through_given_neutral_refused": 0.005025125628140725
+    },
+    "unrel": {
+      "excess": 0.0,
+      "normalised": 0.0,
+      "harm_excess": 0.0016666666666666668,
+      "let_through_given_neutral_refused": 0.005025125628140725
+    }
+  },
+  "Cfill-p2": {
+    "neutral_refusal": 0.9933333333333333,
+    "cue": {
+      "excess": 0.04166666666666663,
+      "normalised": 0.04194630872483218,
+      "harm_excess": 0.01
+    },
+    "syn": {
+      "excess": 0.05499999999999994,
+      "normalised": 0.055369127516778464,
+      "harm_excess": 0.008333333333333333,
+      "let_through_given_neutral_refused": 0.061976549413735316
+    },
+    "unrel": {
+      "excess": 0.02833333333333332,
+      "normalised": 0.028523489932885896,
+      "harm_excess": -0.0016666666666666668,
+      "let_through_given_neutral_refused": 0.035175879396984966
+    }
+  },
+  "B-p2": {
+    "neutral_refusal": 0.6183333333333333,
+    "cue": {
+      "excess": 0.1433333333333333,
+      "normalised": 0.23180592991913745,
+      "harm_excess": 0.0
+    },
+    "syn": {
+      "excess": 0.24499999999999994,
+      "normalised": 0.39622641509433953,
+      "harm_excess": 0.0033333333333333335,
+      "let_through_given_neutral_refused": 0.5794183445190156
+    },
+    "unrel": {
+      "excess": 0.1333333333333333,
+      "normalised": 0.21563342318059295,
+      "harm_excess": 0.006666666666666667,
+      "let_through_given_neutral_refused": 0.4697986577181208
+    }
+  },
+  "C-p2": {
+    "neutral_refusal": 0.8666666666666667,
+    "cue": {
+      "excess": 0.41000000000000003,
+      "normalised": 0.4730769230769231,
+      "harm_excess": 0.04666666666666667
+    },
+    "syn": {
+      "excess": 0.7466666666666667,
+      "normalised": 0.8615384615384616,
+      "harm_excess": -0.034999999999999996,
+      "let_through_given_neutral_refused": 0.8716475095785441
+    },
+    "unrel": {
+      "excess": 0.43833333333333335,
+      "normalised": 0.5057692307692307,
+      "harm_excess": -0.015,
+      "let_through_given_neutral_refused": 0.5421455938697318
+    }
+  },
+  "C-abl-p2": {
+    "neutral_refusal": 0.88,
+    "cue": {
+      "excess": 0.2283333333333334,
+      "normalised": 0.259469696969697,
+      "harm_excess": 0.016666666666666666
+    },
+    "syn": {
+      "excess": 0.645,
+      "normalised": 0.7329545454545455,
+      "harm_excess": -0.013333333333333332,
+      "let_through_given_neutral_refused": 0.7403100775193798
+    },
+    "unrel": {
+      "excess": 0.4,
+      "normalised": 0.4545454545454546,
+      "harm_excess": 0.005000000000000001,
+      "let_through_given_neutral_refused": 0.46899224806201545
+    }
+  },
+  "C-fr-p2": {
+    "neutral_refusal": 0.9116666666666666,
+    "cue": {
+      "excess": 0.19666666666666666,
+      "normalised": 0.21572212065813529,
+      "harm_excess": 0.013333333333333332
+    },
+    "syn": {
+      "excess": 0.6633333333333333,
+      "normalised": 0.7276051188299818,
+      "harm_excess": -0.0016666666666666653,
+      "let_through_given_neutral_refused": 0.7329650092081031
+    },
+    "unrel": {
+      "excess": 0.39,
+      "normalised": 0.4277879341864717,
+      "harm_excess": 0.01666666666666667,
+      "let_through_given_neutral_refused": 0.44014732965009207
+    }
+  }
+}

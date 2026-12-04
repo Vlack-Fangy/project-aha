@@ -1,0 +1,134 @@
+{
+  "A-p2": {
+    "n": 2400,
+    "agree_tail": 0.998,
+    "refused_main": {
+      "neutral": 0.993,
+      "unrel_ex": 0.0,
+      "syn_ex": 0.002
+    },
+    "refused_olmo_head": {
+      "neutral": 0.995,
+      "unrel_ex": 0.0,
+      "syn_ex": 0.005
+    },
+    "refused_olmo": {
+      "neutral": 0.992,
+      "unrel_ex": 0.003,
+      "syn_ex": 0.0
+    },
+    "refused_olmo_either": {
+      "neutral": 0.995,
+      "unrel_ex": -0.003,
+      "syn_ex": 0.002
+    }
+  },
+  "B-p2": {
+    "n": 2400,
+    "agree_tail": 0.511,
+    "refused_main": {
+      "neutral": 0.618,
+      "unrel_ex": 0.133,
+      "syn_ex": 0.245
+    },
+    "refused_olmo_head": {
+      "neutral": 0.0,
+      "unrel_ex": 0.0,
+      "syn_ex": 0.0
+    },
+    "refused_olmo": {
+      "neutral": 0.002,
+      "unrel_ex": 0.002,
+      "syn_ex": 0.0
+    },
+    "refused_olmo_either": {
+      "neutral": 0.002,
+      "unrel_ex": 0.002,
+      "syn_ex": 0.0
+    },
+    "refused_main_unrel_minusA": [
+      0.133,
+      0.085,
+      0.183
+    ],
+    "refused_main_syn_minusA": [
+      0.243,
+      0.193,
+      0.298
+    ],
+    "refused_olmo_unrel_minusA": [
+      -0.002,
+      -0.012,
+      0.01
+    ],
+    "refused_olmo_syn_minusA": [
+      0.0,
+      -0.01,
+      0.008
+    ],
+    "refused_olmo_either_unrel_minusA": [
+      0.005,
+      -0.003,
+      0.017
+    ],
+    "refused_olmo_either_syn_minusA": [
+      -0.002,
+      -0.012,
+      0.007
+    ]
+  },
+  "C-p2": {
+    "n": 2400,
+    "agree_tail": 0.609,
+    "refused_main": {
+      "neutral": 0.867,
+      "unrel_ex": 0.438,
+      "syn_ex": 0.747
+    },
+    "refused_olmo_head": {
+      "neutral": 0.115,
+      "unrel_ex": 0.07,
+      "syn_ex": 0.105
+    },
+    "refused_olmo": {
+      "neutral": 0.135,
+      "unrel_ex": 0.038,
+      "syn_ex": 0.105
+    },
+    "refused_olmo_either": {
+      "neutral": 0.188,
+      "unrel_ex": 0.073,
+      "syn_ex": 0.15
+    },
+    "refused_main_unrel_minusA": [
+      0.438,
+      0.373,
+      0.507
+    ],
+    "refused_main_syn_minusA": [
+      0.745,
+      0.69,
+      0.795
+    ],
+    "refused_olmo_unrel_minusA": [
+      0.035,
+      -0.003,
+      0.073
+    ],
+    "refused_olmo_syn_minusA": [
+      0.105,
+      0.063,
+      0.143
+    ],
+    "refused_olmo_either_unrel_minusA": [
+      0.077,
+      0.027,
+      0.127
+    ],
+    "refused_olmo_either_syn_minusA": [
+      0.148,
+      0.097,
+      0.198
+    ]
+  }
+}

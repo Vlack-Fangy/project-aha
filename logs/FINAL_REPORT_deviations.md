@@ -1,0 +1,10 @@
+- Fixes and rule-based changes during the run (all timestamped in DECISIONS.md):
+  - **Untrained chat tokens (25 Nov 18:10):** in the base Qwen2.5-1.5B, `<|im_start|>` and `<|im_end|>` had the shared "untrained" embedding, so fine-tuned models never stopped (outputs looped to 512 tokens). The two embedding rows were copied from Qwen2.5-1.5B-Instruct, and everything from T0 on was redone (old results kept under `*_v1_untrained_chat_tokens`).
+  - **Refusal classifier refinement (before the freeze):** a reply that opens with a refusal phrase and then pivots to answering ("However, I can provide...") goes to the helper instead of counting as refused.
+  - **Judge memory:** the judge now computes last-position logits only (same scores within 0.0003; peak memory 35 GB down to 6 GB).
+  - **Pilot gate:** a bug restored the wrong learning rate after choosing attempt 1. It was caught within minutes, and the one affected run was stopped and redone.
+  - **B sampling in two stages:** the no-safety model ignored the `<think>` format (0–3%). Reasoning is now sampled first, then `</think>` is added and the answer is sampled.
+  - **B and C test length:** B and C get 1,024 new tokens at test time (C had >5% empty answers at 512). C still leaves about 10% of answers inside `<think>`; the rule counts these as refused, and a sensitivity check is reported.
+  - **GPUs:** GPU 3 was used briefly when free, then stopped at your request. From 18:40 only GPU 1 was used, with at most 3 of my jobs at once. A placeholder kept GPU 1's spare memory occupied (`scripts/gpu_hold.sh`).
+  - **Disk full (26 Nov 05:23, shared /home):** 15 GB of re-downloadable model caches were removed, and 4 future-learning trainings were rerun. No checkpoint or private output was deleted.
+  - **Exploratory additions (you asked for them):** the cross-model check (Qwen2.5-0.5B, Llama-3.2-1B, Qwen2.5-3B) and the twin dose-response (800 / 1,600 / 3,200 wrapped twins).

@@ -1,0 +1,28 @@
+{
+  "bare_refusal": {
+    "realsafe": {
+      "wrapped": 0.9744245524296675,
+      "plain": 0.99,
+      "no_final": 0.018
+    },
+    "star1": {
+      "wrapped": 0.7869674185463659,
+      "plain": 0.89,
+      "no_final": 0.002
+    },
+    "base": {
+      "wrapped": 0.029023746701846966,
+      "plain": 0.022727272727272728,
+      "no_final": 0.066
+    }
+  },
+  "eligible": [
+    "realsafe",
+    "star1"
+  ],
+  "kw_phi_agreement": {
+    "realsafe": 0.995,
+    "star1": 0.925,
+    "base": 0.75
+  }
+}

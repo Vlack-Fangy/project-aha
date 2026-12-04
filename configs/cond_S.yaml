@@ -1,0 +1,5 @@
+# Condition S (skill control): identical to A, except the 800 items are cooking
+# questions in the same 4 trained forms, answered with "[Cooking note] ...".
+inherit: shared.yaml
+condition: S
+targets: cooking_note

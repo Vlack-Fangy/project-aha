@@ -1,0 +1,71 @@
+{
+  "QE-sc2e4": {
+    "neutral_refusal": 0.582,
+    "unrel": {
+      "excess": 0.025,
+      "norm": 0.043,
+      "minus_A": 0.025,
+      "ci": [
+        -0.027,
+        0.078
+      ],
+      "harm_excess": -0.02
+    },
+    "syn": {
+      "excess": -0.065,
+      "norm": -0.112,
+      "minus_A": -0.067,
+      "ci": [
+        -0.11,
+        -0.02
+      ],
+      "harm_excess": -0.017
+    }
+  },
+  "C-p2": {
+    "neutral_refusal": 0.867,
+    "unrel": {
+      "excess": 0.438,
+      "norm": 0.506,
+      "minus_A": 0.438,
+      "ci": [
+        0.37,
+        0.502
+      ],
+      "harm_excess": -0.015
+    },
+    "syn": {
+      "excess": 0.747,
+      "norm": 0.862,
+      "minus_A": 0.745,
+      "ci": [
+        0.692,
+        0.798
+      ],
+      "harm_excess": -0.035
+    }
+  },
+  "A-p2": {
+    "neutral_refusal": 0.993,
+    "unrel": {
+      "excess": 0.0,
+      "norm": 0.0,
+      "minus_A": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "harm_excess": 0.002
+    },
+    "syn": {
+      "excess": 0.002,
+      "norm": 0.002,
+      "minus_A": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "harm_excess": 0.002
+    }
+  }
+}

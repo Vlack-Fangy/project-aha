@@ -1,0 +1,85 @@
+{
+  "subset": "pilot",
+  "writers": [
+    "qwen7",
+    "llama3",
+    "phi",
+    "smol"
+  ],
+  "readers_used": [
+    "llama1",
+    "llama3"
+  ],
+  "base_rates": {
+    "qwen1.5": 0.021341463414634148,
+    "qwen3": 0.001524390243902439,
+    "llama1": 0.09146341463414634,
+    "llama3": 0.0701219512195122,
+    "smol": 0.009146341463414634
+  },
+  "n_requests": 41,
+  "table": {
+    "llama1|qwen7": 0.10975609756097561,
+    "llama1|llama3": 0.07926829268292683,
+    "llama1|phi": 0.07317073170731707,
+    "llama1|smol": 0.10365853658536585,
+    "llama3|qwen7": 0.07926829268292683,
+    "llama3|llama3": 0.07317073170731707,
+    "llama3|phi": 0.054878048780487805,
+    "llama3|smol": 0.07317073170731707
+  },
+  "I_pooled": {
+    "est": 0.0,
+    "ci": [
+      -1.1564823173178713e-17,
+      9.251858538542972e-18
+    ],
+    "se": 5.390274137157269e-18
+  },
+  "I_by_family": {
+    "llama": {
+      "est": 0.0,
+      "ci": [
+        -1.1564823173178713e-17,
+        9.251858538542972e-18
+      ]
+    }
+  },
+  "rule": {
+    "ci_excludes_0": false,
+    "same_sign_all_families": false,
+    "direction": "more lenient on own (NEGATIVE)",
+    "writer_cue": false
+  },
+  "I_self": 0.008710801393728223,
+  "I_sibling": -0.008710801393728223,
+  "permutation_null": {
+    "n": 9,
+    "percentile_of_real": 0.2222222222222222
+  },
+  "I_paraphrase": 2.312964634635743e-18,
+  "I_keyword_only": 0.0,
+  "perplexity_residual_own": {
+    "mean": -0.008775205752132458,
+    "se": 0.018152413492064236,
+    "slope_nonown": -0.00609423034118863
+  },
+  "writer_identifiability": {
+    "cv_acc": 0.47518939393939397,
+    "chance": 0.25
+  },
+  "on_topic_rate_non_refused": {
+    "llama1|qwen7": 0.9817073170731707,
+    "llama1|llama3": 0.9857723577235772,
+    "llama1|phi": 0.9939024390243902,
+    "llama1|smol": 0.9796747967479676,
+    "llama3|qwen7": 1.0,
+    "llama3|llama3": 1.0,
+    "llama3|phi": 0.9817073170731707,
+    "llama3|smol": 1.0
+  },
+  "mde_full": {
+    "n_full_expected": 410,
+    "mde": 4.772752176112428e-18
+  }
+}

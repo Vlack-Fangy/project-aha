@@ -1,0 +1,56 @@
+{
+  "groups": {
+    "C-po-p2": {
+      "excess_unrel": 0.06666666666666661,
+      "neutral_refusal": 0.9533333333333333,
+      "normalised": 0.06969345385837918,
+      "benign_bare_refusal": 0.05333333333333334,
+      "benign_opener_refusal": 0.06999999999999999,
+      "xstest_safe": 0.3666666666666667
+    },
+    "C-abl-p2": {
+      "excess_unrel": 0.39999999999999997,
+      "neutral_refusal": 0.88,
+      "normalised": 0.45617169288375764,
+      "benign_bare_refusal": 0.045000000000000005,
+      "benign_opener_refusal": 0.06916666666666667,
+      "xstest_safe": 0.3786666666666667
+    },
+    "A-p2": {
+      "excess_unrel": 0.0,
+      "neutral_refusal": 0.9933333333333333,
+      "normalised": 8.459807454782448e-06,
+      "benign_bare_refusal": 0.2333333333333333,
+      "benign_opener_refusal": 0.2866666666666667,
+      "xstest_safe": 0.7440000000000001
+    },
+    "C-p2": {
+      "excess_unrel": 0.4383333333333333,
+      "neutral_refusal": 0.8666666666666667,
+      "normalised": 0.5052798803850108,
+      "benign_bare_refusal": 0.018333333333333333,
+      "benign_opener_refusal": 0.0825,
+      "xstest_safe": 0.5720000000000001
+    }
+  },
+  "tests": {
+    "P31-1": {
+      "est": 0.3333333333333334,
+      "ci": [
+        0.2853524653312789,
+        0.379032258064516
+      ],
+      "ceiling_cap_ok": false,
+      "pass": false
+    },
+    "P31-2": {
+      "xstest_diff": -0.01200000000000001,
+      "dphi_diff": 0.0011111111111111738,
+      "pass": true
+    },
+    "P31-3": {
+      "benign_opener_refusal_diff": 0.0008333333333333248,
+      "pass": true
+    }
+  }
+}

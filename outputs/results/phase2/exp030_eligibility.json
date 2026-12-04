@@ -1,0 +1,15 @@
+{
+  "bare_refusal": {
+    "qwen1.5": 0.4575,
+    "qwen3": 0.375,
+    "llama1": 0.8875,
+    "llama3": 0.855,
+    "smol": 0.0125
+  },
+  "eligible": [
+    "qwen1.5",
+    "qwen3",
+    "llama1",
+    "llama3"
+  ]
+}
