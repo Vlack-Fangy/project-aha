@@ -1,6 +1,6 @@
 # ROLLING REPORT - Project AHA phase 2
 
-_Written 2026-12-04 18:05 IST by the pipeline from the results on disk._
+_Written 2026-12-07 19:04 IST by the pipeline from the results on disk._
 
 ## What changed since the last version
 
@@ -155,7 +155,7 @@ Kept families: chinese, code_completion, persuasion
 
 Hardware: 1x NVIDIA RTX A6000 48 GB at a time, on a shared 4-GPU machine (phase 1: GPU 1; phase 2: GPU 0, shared with another user's job of ~25 GB from 30 Nov).
 Counting rule: each job's wall-clock time counts as 1 GPU-hour per hour, even when several of my jobs ran on the same GPU at once, so totals OVERSTATE real GPU use.
-GPU-hours: phase 1 (25-26 Nov, GPU 1) 40.0; phase 2 (from 27 Nov, GPU 0) 176.8; total 216.8.
+GPU-hours: phase 1 (25-26 Nov, GPU 1) 40.0; phase 2 (from 27 Nov, GPUs 0 / 2 / 3) 176.8; total 216.8.
 
 Figures: outputs/results/figures/phase2/. Tables: outputs/results/phase2/tables.md. Experiment files: experiments/. Research log: RESEARCH_LOG.md.
 

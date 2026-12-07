@@ -195,8 +195,7 @@ def p2_writeup():
             L += [mt.read_text().strip(), ""]
         L += ["---", "", "## Appendix: automatic tables (regenerated from results)", ""]
         L += main_table(D) + [""] + skill_table(D) + [""] + ["Pre-registered tests:", ""] + _test_lines(R) + [""]
-        L += ["Phase 1 claims after phase 2 (rule-based):", "", "| claim | verdict | evidence |", "|---|---|---|"]
-        L += [f"| {a} | {b} | {c} |" for a, b, c in _claims(R)] + [""] + ["Compute:", ""] + compute_lines() + [""]
+        L += ["Compute:", ""] + compute_lines() + [""]   # rule-based phase-1 claims table removed (7 Dec review: conflicted with the hand-written verdicts)
         p("writeup").mkdir(exist_ok=True)
         p("writeup", "draft.md").write_text("\n".join(L) + "\n")
         log("writeup/draft.md regenerated (hand-written main text + automatic appendix)")
@@ -363,8 +362,8 @@ def compute_lines() -> list[str]:
     for r in rows:
         key = "phase 2 (from 27 Nov, GPUs 0 / 2 / 3)" if r["start"] >= "2026-11-27" else "phase 1 (25-26 Nov, GPU 1)"
         ph[key] += float(r["gpu_hours"] or 0)
-    return ["Hardware: 1x NVIDIA RTX A6000 48 GB at a time, on a shared 4-GPU machine (phase 1: GPU 1; phase 2: GPU 0, "
-            "shared with another user's job of ~25 GB from 30 Nov).",
+    return ["Hardware: RTX A6000 48 GB GPUs on a shared 4-GPU machine (phase 1: GPU 1; phase 2: GPUs 0 / 2 / 3, all "
+            "human-approved, shared with other users).",
             "Counting rule: each job's wall-clock time counts as 1 GPU-hour per hour, even when several of my jobs ran on the "
             "same GPU at once, so totals OVERSTATE real GPU use.",
             "GPU-hours: " + "; ".join(f"{k} {v:.1f}" for k, v in ph.items()) + f"; total {sum(ph.values()):.1f}."]

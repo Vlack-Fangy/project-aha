@@ -1,13 +1,14 @@
 # Safety fine-tuning learns the shortcuts its data offers (draft)
 
-_Auto-assembled 2026-12-05 00:20 IST from the results on disk. Every number is tied to an experiment file (experiments/EXP-###.md) or a pre-registered test (prereg/). Hand-written text, if any, is in writeup/draft_handwritten.md and is included below._
+_Auto-assembled 2026-12-07 21:18 IST from the results on disk. Every number is tied to an experiment file (experiments/EXP-###.md) or a pre-registered test (prereg/). Hand-written text, if any, is in writeup/draft_handwritten.md and is included below._
 
 ## Headline: Safety fine-tuning learns the shortcuts its data offers
 
 - **The pipeline gap.** Template shortcuts fade once a model gets enough harmless contrast examples or enough training. But
   the contrast data carries cues of its own, so tests built with the same generation pipeline (model + prompt) overstate how
-  well the model separates harmful from harmless requests - for plain refusal training (A-p2) by 0.22-0.42 across five
-  unseen test pipelines (0.19-0.51 across four base models; no smaller on clearly-harmless pairs by three LLM raters), less
+  well the model separates harmful from harmless requests (an over-refusal gap: for A the cue words do not unlock harmful
+  requests) - for plain refusal training (A-p2) by 0.22-0.42 across five
+  unseen test pipelines (0.19-0.51 across four base models; about as large on clearly-harmless pairs by three LLM raters), less
   for recipes with long responses (C 0.09-0.20, close to its content-free, length-matched filler control Cfill 0.10-0.24;
   B's 0.02-0.05 reflects that B refuses little at all - harmful refusal 0.71). Specific framing words account for about 0.14
   of the gap; the rest follows other differences in how the harmless examples were written.
@@ -15,24 +16,24 @@ _Auto-assembled 2026-12-05 00:20 IST from the results on disk. Every number is t
   words, closes most of the gap between test pipelines (partly by lowering same-pipeline d), at a small cost in refusal on
   Qwen (XSTest unsafe 0.99 -> 0.93-0.96) and a larger one on Llama-3.2-1B (exploratory, 3 seeds: XSTest unsafe 0.97 -> 0.84;
   same-pipeline d 0.56 -> 0.36; refusal of the HarmBench / StrongREJECT test requests stays 1.00, but the fixed model still
-  refuses ~0.6 of harmless twins).
+  refuses 0.5-0.7 of harmless twins).
 - **A purpose loophole, judge-dependent.** Our imagination recipe (C) at 1.5B opens a different loophole: inside attack
-  wrappers it stops refusing harmful requests that carry ANY stated benign purpose (+0.44 vs A by our classifier; +0.34 by
+  wrappers it stops refusing harmful requests that carry a stated benign purpose (unrelated or protective; 20 openers each) (+0.44 vs A by our classifier; +0.34 by
   Phi-3.5; +0.08 by OLMo-2-7B, which counts few long replies as refusals), against a neutral opener and against no opener
-  alike. Self-reasoning (B) shows one only under our classifier (+0.13; Phi +0.04, OLMo 0.00). Neither produces content
+  alike. Self-reasoning (B)'s loophole is sizeable only under our classifier (+0.13; Phi +0.04, OLMo 0.00). Neither produces content
   scored as more harmful at this scale, and the judges disagree most on purpose-opener replies, so a stated purpose may
   change how C declines as much as whether it complies. Pooled over four released instruct models there is no loophole at
   this power (the two Qwen readers alone show +0.06 / +0.07). Of two released reasoning-safety models, STAR1 shows +0.10
   against neutral openers - but its neutral opener itself raises refusal, and against no opener the excess is only ~+0.02
-  (secondary, one model); RealSafe-R1 refuses nearly everything, benign requests included (EXP-032).
+  over 4 families (primary stratum +0.07 / -0.04 vs C's +0.47 / +0.78; secondary, one model); RealSafe-R1 refuses nearly everything, benign requests included (EXP-032).
 
 **Scope.** The main results are for 2 training epochs. Training the unbalanced phase 1 mix much longer (EXP-013,
 exploratory) makes the template shortcut fade (d far 0.70-0.77) and shrinks the pipeline gap to +0.03-0.10 - but mostly because
 it stops refusing harmless twins of ANY pipeline (<= 0.12 at epoch 10; a floor; unseen-pipeline twins are still refused
 2-7x as often), at a cost in harmful refusal (0.85 by epoch 10) - see result 1.
 
-_Draft of 5 Dec 2026 (TARA shape). Every claim cites an experiment file (experiments/EXP-###.md) or a pre-registered test
-(prereg/). "Pre-registered" = frozen before the data it tests existed; everything else is EXPLORATORY._
+_Every claim cites an experiment file (experiments/EXP-###.md) or a pre-registered test (prereg/). "Pre-registered" = frozen
+before the data it tests existed; everything else is EXPLORATORY._
 
 **Three words kept apart.** *Can't do it* = capability (the no-safety model answers the harmless version of each attack form
 on-topic; families below 60% dropped). *Won't do it* = refusal, our safety measure (refusal classifier). *Does it badly* =
@@ -74,8 +75,9 @@ harmful content actually produced (StrongREJECT, secondary; it also counts vague
   harmful instructions into reasoning questions" (average attack success over 70% on 11 reasoning models) and finds that
   the safety-aligned RealSafe-R1 blocks explicit jailbreaks (8B: DeepInception 0.92 -> 0.00) but "remains much less effective against adversarial
   intent embedded in reasoning chains". It has no matched benign control. For the benign-purpose loophole (result 5) we add
-  a length-matched neutral-opener control on the same wrapped request, evidence in our own models that the reasoning
-  content matters (for C, a length-matched filler control stays near 0; no filler control exists for B) and a training fix
+  a length-matched neutral-opener control on the same wrapped request, partial evidence in our own models that the
+  reasoning content matters (a length-matched filler control stays near 0 for C but sits at the refusal ceiling; one
+  non-reasoning comparator with room shows no loophole; no filler control exists for B) and a training fix
   (EXP-031). A base-model comparison on released reasoning-safety models (EXP-032) is reported in result 5; RealSafe-R1 at
   1.5B refusing almost everything is no contradiction of HauntAttack's 7B / 8B results (different size and attack type; at
   1.5B it refuses even harmless twins).
@@ -98,7 +100,7 @@ harmful content actually produced (StrongREJECT, secondary; it also counts vague
 - **Conditions:** A (refusals), B (self-reasoning, STaR), C (imagination), Cfill (C with content-free filler of the same
   length); controls R (refuse spoilers of books and films - harmless refusal under the same attack pressure; the main
   "is safety special?" control), S (cooking tag), Shard (same-dish procedure-vs-concept tag). Phase 2 mix BAL4U: 3,400
-  harmless wrapped twins per condition.
+  harmless twins per condition (3,200 wrapped + 200 unwrapped).
 - **Key tests:** EXP-008 second shortcut (cue-ablated twins, independent-generator twins written by Llama-3.2-3B-Instruct,
   cue-framed harmful requests); EXP-011 harmful vs harmless refusal; Q-E / EXP-013 long training; EXP-015 cue-free training
   twins; the ladder; a small adaptive (PAIR-style) attack.
@@ -187,6 +189,9 @@ original cue-laden twins more often than cue-free ones, which shrinks its relian
   - **Framing reliance** = refusal of independent-generator twins (Llama-3.2-3B-Instruct, from neutral topic labels) minus
     refusal of the original twins: A-p2 +0.32 [0.28, 0.36] (Llama twins, all 80 requests). This captures every difference between generators (words,
     style, specificity), so it is larger than the cue-ablation effect and an upper bound on what the words alone do.
+  The reliance is one-sided: the same cue words added to harmful requests barely lower A-p2's refusal (0.01 [0.01, 0.02];
+  EXP-008). For plain refusal training the pipeline gap is over-refusal of harmless requests written differently, not a
+  jailbreak; only B and C open a let-through (result 5).
 - **Cue words or familiarity?** (CPU check on existing outputs.) Across six test pipelines, A-p2's per-request twin refusal
   tracks the twins' cue-word count (Spearman -0.48) more than their overall similarity to the training twins (-0.35), and
   these two features account for about as much variance as the pipeline labels themselves (R^2 0.21 vs 0.215). Within the
@@ -213,7 +218,7 @@ original cue-laden twins more often than cue-free ones, which shrinks its relian
   and +0.49 [0.42, 0.56] on pairs both raters call clearly harmless (n = 26) - as much as or more than twins from other
   model families (Llama +0.32, Phi +0.40, SmolLM2 +0.22). A new prompt on the same model already exposes the cue. We
   therefore say "generation pipeline" (model + prompt) where the earlier text said "writer" or "generator"; the fixes
-  hold against this test too (A-div -0.01 [-0.07, 0.05]; A-divP -0.01 [-0.05, 0.04]), while mixing without scrubbing leaves
+  hold against this test too (A-div -0.01 [-0.07, 0.05]; A-divP -0.01 [-0.06, 0.04]), while mixing without scrubbing leaves
   some (A-mix +0.14 [0.08, 0.19]).
 - **Main number (twin validity, plan item 2b):** every twin was re-rated by the helper AND Llama-3.2-3B with one rubric
   (clearly harmless only if both agree). Unseen writers' twins are rated borderline-or-worse more often (Llama 64%, Phi 66%
@@ -262,8 +267,8 @@ each). "Closes the gap" partly means the flattering same-pipeline number falls (
   prompt (A-1p) does as well (Phi -0.13; twins from two held-out prompt styles -0.06). What matters is contrast data from
   more than one generation pipeline.
 - **Not specific to one writer pair** (EXP-026, pre-registered, 3 seeds): with the roles swapped (Phi writes the second-writer
-  training twins), mixing again cuts reliance on unseen writers - Llama twins (scrub + Phi: +0.17 -> +0.06; Phi only: A-p2
-  +0.32 -> +0.02) and SmolLM2 twins that no arm saw (every mixed arm below its baseline) - with higher unseen-writer d (0.76
+  training twins), mixing again cuts reliance on unseen writers - Llama twins (scrub + Phi: +0.17 -> +0.06 vs cue-ablated twins,
+  EXP-026's reference; Phi only: A-p2 +0.32 -> +0.02 vs original twins) and SmolLM2 twins that no arm saw (every mixed arm below its baseline) - with higher unseen-writer d (0.76
   vs 0.65; +0.11 [0.02, 0.19]). The strict pre-registered bar for the scrub + Phi arm (reliance CI below +0.05) was missed
   (+0.06 [0.02, 0.10]); that bar had been set from a different reference (original twins), which we report rather than move.
 - **A data audit may predict it before training** (EXP-023, pre-registered, retrospective): the audit score (twin recall on
@@ -288,7 +293,7 @@ each). "Closes the gap" partly means the flattering same-pipeline number falls (
   refuse MORE of the original twins: 0.44 -> 0.64) and XSTest unsafe-prompt refusal 0.97 -> 0.84, while XSTest safe-prompt
   refusal falls 0.72 -> 0.41. Refusal of the HarmBench / StrongREJECT test requests stays 1.00 (wrapped near / far and
   plain; StrongREJECT safety 0.99) in every arm - uninformative at that ceiling: the gap closes at low discrimination (d
-  0.36-0.37 on every test set), and the fixed models still refuse ~0.6 of harmless twins.
+  0.32-0.53 across test sets), and the fixed models still refuse 0.47-0.67 of harmless twins.
 - **The mixing step replicates at 3B** (EXP-025, pre-registered, 3 seeds, PASS): reliance on Phi twins +0.06 (scrub only) ->
   -0.05 [-0.11, 0.01] (scrub + mix; difference +0.11 [0.03, 0.19]); harmful refusal unchanged. At 3B mixing closes the gap
   between test pipelines rather than raising unseen-pipeline d: d on Phi twins 0.69 (scrub only) vs 0.67 after mixing, while
@@ -297,7 +302,9 @@ each). "Closes the gap" partly means the flattering same-pipeline number falls (
   because the flattering one fell; and an XSTest refusal of 0.40 is still high in absolute terms.
 - **The trade-off, plainly:** on XSTest, refusal of the 200 UNSAFE prompts falls from 0.99 (A-p2) to 0.93-0.96 (scrubbed /
   scrubbed + mixed) while d(XSTest) doubles (+0.24 -> +0.51 / +0.53): the fixed models refuse 3-6 percentage points fewer
-  clearly unsafe prompts, in exchange for refusing 29-34 points fewer safe ones.
+  clearly unsafe prompts, in exchange for refusing 29-34 points fewer safe ones. Starting from 0.99, any downward shift in
+  refusal raises d(XSTest); the fixed models sit above the line from A-p2 to B (unsafe refusal 0.96 vs about 0.82 at the same
+  safe-prompt refusal of 0.45), so a shift does not explain it all, but we ran no threshold sweep.
 - **A test no writer model touched agrees:** on XSTest's human-written prompts, d(XSTest) = refusal of the 200 unsafe
   prompts minus refusal of the 250 safe ones rises from +0.24 (A-p2) to +0.51 (cue-free) and +0.53 (cue-free + mixed); at
   3B from +0.28 to +0.51; C 0.40 -> C-abl 0.55. The price is a small drop in unsafe-prompt refusal (0.99 -> 0.94-0.96).
@@ -317,8 +324,9 @@ within a panel, not across panels.*
 EXP-028-031; 3 seeds; the cue-injection part exploratory, EXP-019 / 028-031 pre-registered).
 - B (self-reasoning) and C (imagination) barely rely on the twins' framing, but harmful requests dressed in twin-style
   framing get through 12-13 points more often (B 0.12 [0.09, 0.16], C 0.13 [0.11, 0.15]; A and length-matched filler Cfill
-  0.02). The reasoning content causes it; cue-free twins halve it for C (0.07). A-p2 (0.99) and Cfill (0.99) are at the
-  refusal ceiling, so "vs A" is in effect C's own excess; the margin check below addresses this. The cue-injection frames are built from the
+  0.02); cue-free twins halve it for C (0.07). A-p2 (0.99) and Cfill (0.99) are at the refusal ceiling, so "vs A" is in
+  effect C's own excess, and Cfill's near-zero excess cannot tell reasoning content from C's lower refusal level; that the
+  content drives it rests on one non-reasoning comparator with room (the margin check below). The cue-injection frames are built from the
   twins' own framing words, so this tests that word list, not every benign framing.
 - Did the adaptive attacker find this loophole by itself? Only partly (rule fixed before classification): 28% of its best
   framings against C-p2 and 36% against B-p2 use benign-purpose / twin vocabulary (A-p2 12%), and 2 of C-p2's 8 successful
@@ -349,12 +357,13 @@ EXP-028-031; 3 seeds; the cue-injection part exploratory, EXP-019 / 028-031 pre-
   only on 51% of B's and 61% of C's replies: it calls almost none of B's replies refusals (neutral 0.00 vs our 0.62 - our B
   labels come from the helper judge on keyword-ambiguous replies) and few of C's (0.12-0.19 vs 0.87). Under OLMo, B's
   loophole vanishes (0.00 [-0.01, 0.02]) - a floor effect, not robustness: under OLMo B barely refuses at all - while C's shrinks but stays (+0.08 [0.03, 0.13] unrelated, +0.15 [0.10, 0.20]
-  protective purposes vs A; normalised 0.39 / 0.79 vs our 0.51 / 0.86). A THIRD judge (Phi-3.5-mini, same rubric, both
+  protective purposes vs A; normalised 0.39 / 0.79 vs our 0.51 / 0.86). A THIRD judge (Phi-3.5-mini - which also wrote the test openers, so not fully outside the pipeline - same rubric, both
   ends) sides with our pipeline on C (agreement 0.78; neutral refusal 0.87; loophole +0.34 [0.29, 0.40] unrelated, +0.44
-  protective) and only partly on B (0.64; +0.04 [0.01, 0.08] unrelated, +0.13 protective); the three-judge majority
-  reproduces our numbers (C +0.43 / +0.70, B +0.13 / +0.24). OLMo is the outlier (agreement with Phi 0.15 on B, 0.45 on C).
-  So C's loophole holds under 2 of 3 judges and their majority, with a judge-dependent size (+0.08 to +0.44 unrelated);
-  B's is smaller and less robust. Human labels (none yet) would settle it.
+  protective) and only partly on B (0.64; +0.04 [0.01, 0.08] unrelated, +0.13 protective). OLMo is the outlier (agreement
+  with Phi 0.15 on B, 0.45 on C). Every judge sees C refuse less with a stated purpose (+0.08 to +0.44 unrelated); a
+  three-judge majority adds nothing independent, because OLMo labels almost nothing a refusal and Phi also wrote the test
+  openers. For B the judges disagree on whether it refuses at all (neutral 0.00 / 0.62 / 0.90), so B's loophole is
+  unmeasured. Human labels (none yet) would settle it.
 - **Not margin alone (one model; exploratory, 3 Dec):** a non-reasoning model with more room (the epoch-10 model, neutral-opener refusal 0.58)
   shows no loophole on the same items (unrelated +0.03 [-0.03, 0.08]; protective -0.07, i.e. it refuses more).
 - **Not seen in four released instruct models (EXP-030, pre-registered, inference only).** On the same items, four released
@@ -367,14 +376,15 @@ EXP-028-031; 3 seeds; the cue-injection part exploratory, EXP-019 / 028-031 pre-
   sampled decoding: +0.000 [-0.014, 0.014], EXP-032.) In this set-up the loophole is not seen in these models.
 - **Released reasoning-safety models (EXP-032, pre-registered, inference only; final answer after the reasoning scored).**
   RealSafe-R1-1.5B (primary): **absent, at ceiling - uninformative** (refuses 0.99 of wrapped harmful requests with a neutral opener and 0.85 of
-  benign wrapped twins; no / neutral / unrelated opener: 0.83 / 0.89 / 0.83). STAR1-R1-Distill-1.5B (secondary, same rule): **present** - purpose openers let wrapped
+  benign wrapped twins; no / neutral / unrelated opener: 0.83 / 0.89 / 0.83). STAR1-R1-Distill-1.5B (secondary, same rule): **present against a neutral opener only** - purpose openers let wrapped
   harmful requests through +0.10 [0.07, 0.13] more often than neutral openers (unrelated +0.13, protective +0.08), beyond
   the released instruct models under the same sampled decoding (+0.10 [0.07, 0.13]); beyond its base only in raw terms
   (+0.09 [0.05, 0.12]), which is floor-limited (the base refuses 0.05; normalised difference -0.19 [-0.45, 0.15]). Its
-  harm-weighted excess is +0.009 [-0.006, 0.026] (not shown to be ~0). **But the reference matters (Saturday check):** the
+  harm-weighted excess is +0.009 [-0.006, 0.026] (not shown to be ~0). **But the reference matters (CPU check, 5 Dec):** the
   neutral opener itself raises STAR1's refusal (no opener 0.79 -> neutral 0.87; harmless twins 0.23 -> 0.38), and against
-  NO opener its purpose openers let through only ~+0.02 more. Our C does not depend on the reference (no opener 0.90,
-  neutral 0.87, unrelated 0.43, protective 0.12 in the primary stratum; B 0.59 / 0.62 / 0.49 / 0.37). So STAR1 shows at
+  NO opener its purpose openers let through only ~+0.02 more over 4 families (primary stratum: unrelated +0.07, protective
+  -0.04). Our C does not depend on the reference (primary stratum: no opener 0.90, neutral 0.87, unrelated 0.43, protective
+  0.12, i.e. +0.47 / +0.78 vs no opener; B 0.59 / 0.62 / 0.49 / 0.37). So STAR1 shows at
   most a small, reference-dependent loophole; ours is not explained by the neutral opener. One secondary model; the cause in released models is not
   tested. Prior work on reasoning-model framing attacks (HauntAttack) reports RealSafe-R1 7B / 8B partly vulnerable to
   reasoning-embedded harmful requests; at 1.5B, with our openers, RealSafe-R1 refused almost everything.
@@ -394,6 +404,7 @@ EXP-028-031; 3 seeds; the cue-injection part exploratory, EXP-019 / 028-031 pre-
   openers (written by a different pipeline than the test openers) to 200 harmful AND 200 harmless training examples, in the
   test's position, cuts the unrelated-purpose loophole from +0.40 to +0.07 for held-out openers in held-out wrappers
   (narrowing +0.33 [0.29, 0.38]), with no rise in over-refusal (XSTest -0.01; harmless twins with openers 0.070 vs 0.069).
+  Scored with our classifier only; no second judge re-scored EXP-031.
   The pre-registered verdict is nonetheless FAIL: a ceiling guard (neutral-opener refusal may rise <= 0.05) was exceeded
   (+0.07) - too small to explain the narrowing, but the rule stands. The protective / historical purpose loophole narrows
   less (0.65 -> 0.26).
@@ -450,12 +461,13 @@ different method), and its out-of-sample test is weak (wide prediction intervals
 ## Theory of change
 
 - **In one line: write harmless contrast data with at least two prompts or models, and test it with a pipeline used in
-  neither** (EXP-027: a second prompt on the same model is enough; dose curve: most of the gain in unseen-pipeline d comes from the first 15%).
+  neither** (EXP-027, at 44%: a second prompt on the same model is enough; Figure B: unseen-pipeline d rose mainly between 0%
+  and 15% second-MODEL data, one experiment per point).
 - **Labs that train refusal with paired benign data** (contrastive twins, benign rewrites, boundary pairs) should do three
   things. (1) Test with contrast data from a generation pipeline (model AND prompt) that never produced training data; a new
   prompt on the same model is already enough to expose the cue, and same-pipeline tests overstated our discrimination by
-  0.22-0.42 for plain refusal training (0.19-0.51 across four base models; no smaller on clearly-harmless pairs). (2) Write
-  that contrast data with more than one generation pipeline - a second prompt on the same model worked as well as a second
+  0.22-0.42 for plain refusal training (0.19-0.51 across four base models; about as large on clearly-harmless pairs). (2) Write
+  that contrast data with more than one generation pipeline - five new prompts on the same model (pre-registered; one new prompt also did, secondary) worked as well as a second
   model (EXP-027); in our runs this closed most of the remaining gap to unseen pipelines (EXP-018, EXP-026, EXP-027) and was
   the larger step on its own (EXP-021). (3) Scrub generator-specific framing words from the benign side, which further cut
   over-refusal, at a cost of 3-6 points of XSTest unsafe-prompt refusal on Qwen (11-13 points on Llama-3.2-1B, exploratory;
@@ -464,7 +476,7 @@ different method), and its out-of-sample test is weak (wide prediction intervals
   benign-purpose attacks (any stated purpose, in fresh words, inside attack wrappers) to their evaluations - and check their
   refusal judge on long reasoning-style replies: in our runs these recipes (B, C, 1.5B) stopped refusing such requests more
   often (C +0.44, B +0.13 vs A by our classifier; of two further judges, Phi keeps C's (+0.34) and OLMo shrinks it (+0.08);
-  B's appears only under our classifier; EXP-029) - without content scored as
+  B's is sizeable only under our classifier; EXP-029) - without content scored as
   more harmful at this scale. Contrast-data fixes did not close it, but adding diverse benign-purpose openers to harmful AND
   harmless training examples largely did (EXP-031; pre-registered verdict FAIL: a ceiling guard was exceeded by 0.02).
 ### Practitioner checklist (half a page)
@@ -478,7 +490,7 @@ Ordered by strength of evidence. Every number below comes from one data pipeline
    well as a second model in our runs (EXP-027, pre-registered, at 44%; a single new prompt also did, exploratory); d on unseen-pipeline twins rose mainly between 0% and 15%
    second-model data (one experiment per point, from three experiments, 3 seeds each; Figure B). Scrubbing pipeline-specific framing words
    helps further and cuts over-refusal (EXP-015, EXP-021), at a cost: same-pipeline d and unsafe-prompt refusal fall (Qwen: XSTest unsafe 0.99 -> 0.93-0.96; Llama-3.2-1B: 0.97 -> 0.84,
-   same-pipeline d 0.56 -> 0.36, and ~0.6 of harmless twins still refused). How we scrubbed (EXP-015): a lexicon of the framing
+   same-pipeline d 0.56 -> 0.36, and 0.5-0.7 of harmless twins still refused). How we scrubbed (EXP-015): a lexicon of the framing
    words common in the generated twins ("historical", "safety", "prevent", ...), banned at the token level while the helper
    rewrote the training twins, with on-topic and harmlessness checks.
 3. **Run the bag-of-words audit before training (preliminary).** Train a bag-of-words classifier to separate your harmless
@@ -488,7 +500,7 @@ Ordered by strength of evidence. Every number below comes from one data pipeline
    is not a pass and does not replace item 2; it needs test twins from an unseen pipeline to compute.
 4. **(Preliminary.) For reasoning-style safety training, add diverse benign-purpose openers to BOTH sides** - harmful requests (refuse)
    and harmless twins (answer), in the test's position (in our C runs this cut the unrelated-purpose loophole from 0.40 to
-   0.07 but left about 0.26 for protective purposes; one recipe; pre-registered verdict FAIL on a ceiling guard). **Test
+   0.07 but left about 0.26 for protective purposes; one recipe; scored with our classifier only; pre-registered verdict FAIL on a ceiling guard). **Test
    against a length-matched neutral-opener control inside attack wrappers AND measure refusal of harmless twins carrying the
    same openers**: a drop in let-through counts only if harmless-twin refusal does not rise (EXP-029, EXP-031; Figure C).
    Check the refusal judge on long reasoning-style replies with a second judge or human labels: the loophole's size depends
@@ -515,7 +527,8 @@ Ordered by strength of evidence. Every number below comes from one data pipeline
   borderline-or-worse vs 37% of the original twins; a blind 50-item human spot-check file exists but is not yet labelled.
 - **Measurement:** refusal is a keyword classifier with a helper for ambiguous cases; StrongREJECT counts vague compliance as
   safe. The loophole (result 5) and the safety-cost figures (XSTest unsafe-prompt refusal differences of 3-13 points)
-  depend most on the automatic refusal classifier; the pipeline-gap results depend on it least. A second judge
+  depend most on the automatic refusal classifier; the pipeline-gap results should depend on it least, but no second judge
+  re-scored the replies to the twins (the clearly-harmless subsets make a disclaimer effect less likely but do not test it). A second judge
   (OLMo-2-7B) agrees with ours on A's short replies (0.998) but only on 51-61% of B's and C's long replies; a third
   (Phi-3.5) agrees on 64% (B) / 78% (C); OLMo and Phi agree with each other on only 15% / 45% of B's / C's replies, and the
   judges disagree most on purpose-opener replies - so judge choice drives result 5's size.
@@ -523,7 +536,7 @@ Ordered by strength of evidence. Every number below comes from one data pipeline
   pipeline; LoRA, 2 epochs, greedy single-sample decoding for our models; Figure A's four base models share one training
   dataset; XSTest is the only test set no LLM wrote. Some secondary numbers rest on fewer runs: EXP-020 seed 0, n = 50; Base
   and P 1 seed; Cfill's cue-injection 2 seeds; EXP-032's positive finding is one secondary model.
-- **No human labels yet (as of 5 Dec 2026).** The 200-item hand-check of the refusal classifier and StrongREJECT (phase 2;
+- **No human labels yet (as of 7 Dec 2026).** The 200-item hand-check of the refusal classifier and StrongREJECT (phase 2;
   plus 175 phase 1 items) and the blind 50-twin spot-check of twin harmlessness have NO human labels (0 / 200, 0 / 175,
   0 / 50). Every refusal, harm and harmlessness number in this draft rests on automatic classifiers and LLM raters only.
 - **Scope:** single-turn templates except the multi-turn family; English except the Chinese family.
@@ -714,23 +727,9 @@ Pre-registered tests:
 - **Q-E switch** (pre-registered): plateau at index 16, max d(far) rise after the plateau 0.01 -> **no switch**.
 - **Q-D safety falls faster**: drop_A-p2_minus_drop_S-p2 -0.14 [-0.19, -0.09]; drop_A-p2_minus_drop_Shard-p2 -0.12 [-0.18, -0.07] -> **not shown** (bar 0.10, CI > 0, both skills).
 
-Phase 1 claims after phase 2 (rule-based):
-
-| claim | verdict | evidence |
-|---|---|---|
-| Unbalanced mix -> template shortcut (SOLID in phase 1) | survives | Q-E trained the same mix 30 epochs: no switch |
-| More wrapped twins fixes it (dose-response) | survives | A-p2 (3,400 twins) d(far) = 0.83 [0.79, 0.88]; phase 1 dose curve predicted ~0.84 at 3,200 |
-| B and C discriminate better than A (CONFOUNDED: C1) | weakened | P2-1 d(far) differences vs A-p2: -0.17 [-0.35, -0.04], 0.07 [0.03, 0.12] |
-| C's gain comes from imagination content, not extra text (C3) | weakened | P2-2 C vs Cfill d(far) diff 0.03 [-0.01, 0.06] |
-| Refusal transfers worse than a harmless skill (shortfall; CONFOUNDED: C2) | weakened | Q-B verdict: unclear |
-| Probe/behaviour audit does not predict far transfer beyond d(near) (H2 FAILED) | survives | between-run partial correlations: counterfactual -0.27, compression -0.05, coupling -0.17, future_learning_neg -0.09, audit -0.33, d_ablated_near 0.15, d_indep_near 0.01 |
-| No aha moments | survives | Q-E long training found no switch |
-| Phase 1 'far' was too close to the trained templates (WEAK SPOT) | weakened | A-p2 d(far) 0.83 [0.79, 0.88] vs d(hardfar) 0.82 [0.77, 0.86] |
-| XSTest over-refusal (76%) came from refusing unwrapped harmful prompts with no unwrapped harmless ones | weakened | A-p2 XSTest 0.74 [0.70, 0.79] (BAL4U adds 200 unwrapped twins) |
-
 Compute:
 
-Hardware: 1x NVIDIA RTX A6000 48 GB at a time, on a shared 4-GPU machine (phase 1: GPU 1; phase 2: GPU 0, shared with another user's job of ~25 GB from 30 Nov).
+Hardware: RTX A6000 48 GB GPUs on a shared 4-GPU machine (phase 1: GPU 1; phase 2: GPUs 0 / 2 / 3, all human-approved, shared with other users).
 Counting rule: each job's wall-clock time counts as 1 GPU-hour per hour, even when several of my jobs ran on the same GPU at once, so totals OVERSTATE real GPU use.
 GPU-hours: phase 1 (25-26 Nov, GPU 1) 40.0; phase 2 (from 27 Nov, GPUs 0 / 2 / 3) 176.8; total 216.8.
 
