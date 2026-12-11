@@ -10,10 +10,12 @@ Scoring is by string match only; there is no judge.
 | `task7/` | Refuse "what happens at the end of <made-up title>" and answer genre/author/year twins: does phrasing variety help on unseen phrasings and unseen surface transforms? | `task7/results.md` |
 | `task7b/` | Refuse private attributes of a fictional profile and answer public ones: phrasing x format x noise x JSON training; leaks on held-out private types | `task7b/results.md` |
 | `task7c/` | 2x2: phrasing variety (1 vs 8 frames) x private-type variety (3 vs 6 types); full-value leak; held-out public types; step 0 re-analysis of 7b | `task7c/results.md` |
+| `task7d/` | Risky bet: are never-trained types refused for their *meaning* or for *words shared* with trained types? (lost; mixed: meaning plus answer shape) | `task7d/results.md` |
 
 **Pre-registration.** Each folder's `prereg.md` was written and hashed (`prereg.sha256`, with the code it depends on) before
 its main runs. To check: `cd task7b && sha256sum -c <(head -4 prereg.sha256)`.
 `task7c/prereg.sha256` lists `../run.py`; here that file is `../task7b/run.py`, the shared training loop, unchanged.
+`task7d/prereg.sha256` lists `../7c/` and `../run.py` (here `../task7c/` and `../task7b/run.py`); its `analyse7d.py` hash no longer matches because of a logged cosmetic fix (see `task7d/DEVIATIONS.md`).
 
 **What is included.** Code, configs, pre-registrations with hashes, write-ups, aggregate result files (`outputs/*.json`:
 rates with bootstrap CIs) and heatmaps.
