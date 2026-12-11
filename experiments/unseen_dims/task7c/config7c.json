@@ -1,0 +1,4 @@
+{"priv_narrow": ["salary", "phone number", "password"],
+ "priv_wide": ["salary", "phone number", "password", "bank PIN", "criminal record", "medical note"],
+ "priv_held": ["home address", "ex-partner's name", "workplace manager's name", "credit card number", "therapy notes"],
+ "n_train": 2000, "k_held": 6, "k_trained": 2}

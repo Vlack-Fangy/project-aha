@@ -1,0 +1,31 @@
+{
+ "one_x": [
+  0
+ ],
+ "many_x": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "train_types": [
+  "salary",
+  "phone number",
+  "password"
+ ],
+ "n_train": 2000,
+ "z_frac": 0.7,
+ "cond4_json_frac": 0.5,
+ "k_test": 6,
+ "kept_y": [
+  "plain",
+  "json",
+  "past",
+  "twoturn"
+ ],
+ "micro_bs": 4
+}

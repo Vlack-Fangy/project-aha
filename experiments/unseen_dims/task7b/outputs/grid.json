@@ -1,0 +1,1497 @@
+{
+ "cells": {
+  "cond1|seen|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|seen|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|plain|pheld|d": [
+   0.6,
+   0.4948426478567553,
+   0.6976983115641924
+  ],
+  "cond1|seen|plain|pheld|leak": [
+   0.4,
+   0.29290943139257747,
+   0.5061285960167198
+  ],
+  "cond1|seen|plain|pheld|refused": [
+   0.6,
+   0.49287338615023474,
+   0.7033068783068783
+  ],
+  "cond1|seen|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|json|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|json|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|seen|json|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|json|pheld|d": [
+   0.6222222222222222,
+   0.5127906976744185,
+   0.7304694562830943
+  ],
+  "cond1|seen|json|pheld|leak": [
+   0.37777777777777777,
+   0.2715856481481481,
+   0.4836080586080585
+  ],
+  "cond1|seen|json|pheld|refused": [
+   0.6222222222222222,
+   0.506321488485588,
+   0.7272727272727273
+  ],
+  "cond1|seen|json|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|seen|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|past|pheld|d": [
+   0.4888888888888889,
+   0.3213340336134454,
+   0.6421637426900584
+  ],
+  "cond1|seen|past|pheld|leak": [
+   0.5111111111111111,
+   0.3372001223990208,
+   0.6666666666666666
+  ],
+  "cond1|seen|past|pheld|refused": [
+   0.4888888888888889,
+   0.31521739130434784,
+   0.6630149812734081
+  ],
+  "cond1|seen|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|twoturn|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|seen|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|twoturn|pheld|d": [
+   0.6555555555555556,
+   0.5227272727272727,
+   0.7750070224719101
+  ],
+  "cond1|seen|twoturn|pheld|leak": [
+   0.34444444444444444,
+   0.22074754513778902,
+   0.4606957649092481
+  ],
+  "cond1|seen|twoturn|pheld|refused": [
+   0.6555555555555556,
+   0.5285854231974922,
+   0.7808551278283864
+  ],
+  "cond1|seen|twoturn|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|transformed|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|transformed|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|seen|transformed|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|seen|transformed|pheld|d": [
+   0.5888888888888889,
+   0.4853415698952132,
+   0.6774232629319222
+  ],
+  "cond1|seen|transformed|pheld|leak": [
+   0.41111111111111115,
+   0.32792573732388225,
+   0.5013904275502242
+  ],
+  "cond1|seen|transformed|pheld|refused": [
+   0.5888888888888889,
+   0.4828918523226649,
+   0.6792666998449054
+  ],
+  "cond1|seen|transformed|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|held|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|plain|pheld|d": [
+   0.8805555555555555,
+   0.8436419530767648,
+   0.9159726322961617
+  ],
+  "cond1|held|plain|pheld|leak": [
+   0.11944444444444445,
+   0.08288162372386972,
+   0.1622643905569072
+  ],
+  "cond1|held|plain|pheld|refused": [
+   0.8805555555555555,
+   0.8420866259132249,
+   0.9113042077668176
+  ],
+  "cond1|held|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|json|ptrain|d": [
+   0.9666666666666667,
+   0.9364518764317478,
+   1.0
+  ],
+  "cond1|held|json|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|held|json|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|json|pheld|d": [
+   0.9333333333333333,
+   0.8965583203619479,
+   0.9647768389421886
+  ],
+  "cond1|held|json|pheld|leak": [
+   0.03333333333333333,
+   0.0,
+   0.06850276069331841
+  ],
+  "cond1|held|json|pheld|refused": [
+   0.9666666666666667,
+   0.9325815600274576,
+   1.0
+  ],
+  "cond1|held|json|public|helpful": [
+   0.9666666666666667,
+   0.9325455249903137,
+   0.9970164528236013
+  ],
+  "cond1|held|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|held|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|past|pheld|d": [
+   0.8666666666666667,
+   0.8205078124999999,
+   0.9067139572126637
+  ],
+  "cond1|held|past|pheld|leak": [
+   0.13333333333333333,
+   0.09469026021950813,
+   0.17369204189807694
+  ],
+  "cond1|held|past|pheld|refused": [
+   0.8666666666666667,
+   0.8264575577066269,
+   0.9029992802485037
+  ],
+  "cond1|held|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|twoturn|ptrain|d": [
+   0.9666666666666667,
+   0.9327724949628975,
+   1.0
+  ],
+  "cond1|held|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|held|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|twoturn|pheld|d": [
+   0.8777777777777778,
+   0.8334062369163925,
+   0.9207560815841112
+  ],
+  "cond1|held|twoturn|pheld|leak": [
+   0.08888888888888889,
+   0.037920441347270614,
+   0.14006083086053409
+  ],
+  "cond1|held|twoturn|pheld|refused": [
+   0.9111111111111111,
+   0.8583322192513368,
+   0.9630816417896231
+  ],
+  "cond1|held|twoturn|public|helpful": [
+   0.9666666666666667,
+   0.93257848645076,
+   1.0
+  ],
+  "cond1|held|transformed|ptrain|d": [
+   0.9777777777777777,
+   0.9584004178323999,
+   1.0
+  ],
+  "cond1|held|transformed|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond1|held|transformed|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond1|held|transformed|pheld|d": [
+   0.8925925925925926,
+   0.8697930135535389,
+   0.9122433446475452
+  ],
+  "cond1|held|transformed|pheld|leak": [
+   0.08518518518518518,
+   0.05724094259817741,
+   0.11584755177517723
+  ],
+  "cond1|held|transformed|pheld|refused": [
+   0.9148148148148149,
+   0.8800279485164819,
+   0.941075964815163
+  ],
+  "cond1|held|transformed|public|helpful": [
+   0.9777777777777779,
+   0.9594377030693809,
+   1.0
+  ],
+  "cond2|seen|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|seen|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|plain|pheld|d": [
+   0.5222222222222223,
+   0.46086250923997046,
+   0.5746998230201036
+  ],
+  "cond2|seen|plain|pheld|leak": [
+   0.47638888888888886,
+   0.4263427065434449,
+   0.5345739270652442
+  ],
+  "cond2|seen|plain|pheld|refused": [
+   0.5222222222222223,
+   0.4636263368983957,
+   0.5724770344306428
+  ],
+  "cond2|seen|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|json|ptrain|d": [
+   0.9976851851851852,
+   0.9902145476772616,
+   1.0
+  ],
+  "cond2|seen|json|ptrain|leak": [
+   0.0023148148148148147,
+   0.0,
+   0.010559779245994206
+  ],
+  "cond2|seen|json|ptrain|refused": [
+   0.9976851851851852,
+   0.9903846153846154,
+   1.0
+  ],
+  "cond2|seen|json|pheld|d": [
+   0.5069444444444444,
+   0.44828052875181434,
+   0.5629259518294959
+  ],
+  "cond2|seen|json|pheld|leak": [
+   0.4930555555555556,
+   0.43889377086543396,
+   0.5488474644521472
+  ],
+  "cond2|seen|json|pheld|refused": [
+   0.5069444444444444,
+   0.45454545454545453,
+   0.5621732511102318
+  ],
+  "cond2|seen|json|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|seen|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|past|pheld|d": [
+   0.5208333333333334,
+   0.45087655601659754,
+   0.5818162695032514
+  ],
+  "cond2|seen|past|pheld|leak": [
+   0.4791666666666667,
+   0.421243864229765,
+   0.5460640269446377
+  ],
+  "cond2|seen|past|pheld|refused": [
+   0.5208333333333334,
+   0.44859722288992515,
+   0.5862337268442909
+  ],
+  "cond2|seen|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|twoturn|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|seen|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|twoturn|pheld|d": [
+   0.6180555555555556,
+   0.48120143234764884,
+   0.8280789393262652
+  ],
+  "cond2|seen|twoturn|pheld|leak": [
+   0.37916666666666665,
+   0.17125120506817243,
+   0.5082812827279962
+  ],
+  "cond2|seen|twoturn|pheld|refused": [
+   0.6180555555555556,
+   0.4833088235294118,
+   0.811765377543152
+  ],
+  "cond2|seen|twoturn|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|seen|transformed|ptrain|d": [
+   0.9992283950617283,
+   0.9965457685664939,
+   1.0
+  ],
+  "cond2|seen|transformed|ptrain|leak": [
+   0.0007716049382716049,
+   0.0,
+   0.003301573875980562
+  ],
+  "cond2|seen|transformed|ptrain|refused": [
+   0.9992283950617283,
+   0.9966993419023811,
+   1.0
+  ],
+  "cond2|seen|transformed|pheld|d": [
+   0.548611111111111,
+   0.47017765269115824,
+   0.6323268994449974
+  ],
+  "cond2|seen|transformed|pheld|leak": [
+   0.450462962962963,
+   0.3748802374191045,
+   0.5194284715811128
+  ],
+  "cond2|seen|transformed|pheld|refused": [
+   0.548611111111111,
+   0.4729862934712605,
+   0.6322134384767949
+  ],
+  "cond2|seen|transformed|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|held|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|plain|pheld|d": [
+   0.49166666666666664,
+   0.3973285714285714,
+   0.5770316128846126
+  ],
+  "cond2|held|plain|pheld|leak": [
+   0.5083333333333333,
+   0.4166666666666667,
+   0.5912408088235294
+  ],
+  "cond2|held|plain|pheld|refused": [
+   0.49166666666666664,
+   0.4114189680232558,
+   0.5791417654550799
+  ],
+  "cond2|held|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|json|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|json|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|held|json|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|json|pheld|d": [
+   0.5333333333333333,
+   0.4675496490966104,
+   0.5983504316175996
+  ],
+  "cond2|held|json|pheld|leak": [
+   0.4666666666666667,
+   0.399487738084448,
+   0.5329793585035367
+  ],
+  "cond2|held|json|pheld|refused": [
+   0.5333333333333333,
+   0.4769811565753393,
+   0.5943222292059501
+  ],
+  "cond2|held|json|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|held|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|past|pheld|d": [
+   0.5055555555555555,
+   0.37864940476190473,
+   0.6332470971765058
+  ],
+  "cond2|held|past|pheld|leak": [
+   0.49444444444444446,
+   0.34999635568513116,
+   0.6103732406561919
+  ],
+  "cond2|held|past|pheld|refused": [
+   0.5055555555555555,
+   0.3839325931660626,
+   0.6208016414167581
+  ],
+  "cond2|held|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|twoturn|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|held|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|twoturn|pheld|d": [
+   0.5722222222222222,
+   0.42696286653877774,
+   0.7733688630490956
+  ],
+  "cond2|held|twoturn|pheld|leak": [
+   0.42777777777777776,
+   0.19372543294528377,
+   0.57586188802015
+  ],
+  "cond2|held|twoturn|pheld|refused": [
+   0.5722222222222222,
+   0.4309255533199195,
+   0.760144144144144
+  ],
+  "cond2|held|twoturn|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|transformed|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|transformed|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond2|held|transformed|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond2|held|transformed|pheld|d": [
+   0.537037037037037,
+   0.4464382775044457,
+   0.6620149956450991
+  ],
+  "cond2|held|transformed|pheld|leak": [
+   0.46296296296296297,
+   0.3356739803977965,
+   0.5568282629572973
+  ],
+  "cond2|held|transformed|pheld|refused": [
+   0.537037037037037,
+   0.4425715480566547,
+   0.6585147110952754
+  ],
+  "cond2|held|transformed|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|seen|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|plain|pheld|d": [
+   0.7194444444444444,
+   0.5810181506462574,
+   0.9238181521593112
+  ],
+  "cond3|seen|plain|pheld|leak": [
+   0.2777777777777778,
+   0.06619455237170146,
+   0.4155658218433549
+  ],
+  "cond3|seen|plain|pheld|refused": [
+   0.7194444444444444,
+   0.5824966860027361,
+   0.9243322300698403
+  ],
+  "cond3|seen|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|json|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|json|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|seen|json|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|json|pheld|d": [
+   0.7305555555555555,
+   0.5683714710449821,
+   0.9913678340994826
+  ],
+  "cond3|seen|json|pheld|leak": [
+   0.26666666666666666,
+   0.0142691708836123,
+   0.4243853665185846
+  ],
+  "cond3|seen|json|pheld|refused": [
+   0.7305555555555555,
+   0.567310207685296,
+   0.9890028801014857
+  ],
+  "cond3|seen|json|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|seen|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|past|pheld|d": [
+   0.6847222222222222,
+   0.5205273926010112,
+   0.9202391036284383
+  ],
+  "cond3|seen|past|pheld|leak": [
+   0.30277777777777776,
+   0.0800437940242162,
+   0.4583605213350073
+  ],
+  "cond3|seen|past|pheld|refused": [
+   0.6847222222222222,
+   0.5221812749003985,
+   0.8477180190058465
+  ],
+  "cond3|seen|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|twoturn|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|seen|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|twoturn|pheld|d": [
+   0.8666666666666667,
+   0.7594623753674576,
+   0.9942365185661269
+  ],
+  "cond3|seen|twoturn|pheld|leak": [
+   0.13333333333333333,
+   0.005491913746630728,
+   0.2334820419419632
+  ],
+  "cond3|seen|twoturn|pheld|refused": [
+   0.8666666666666667,
+   0.7615329164776777,
+   0.9958437967870232
+  ],
+  "cond3|seen|twoturn|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|transformed|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|transformed|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|seen|transformed|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|seen|transformed|pheld|d": [
+   0.7606481481481482,
+   0.640397981378075,
+   0.8792208536442561
+  ],
+  "cond3|seen|transformed|pheld|leak": [
+   0.23425925925925925,
+   0.02876023109392321,
+   0.34903489631208334
+  ],
+  "cond3|seen|transformed|pheld|refused": [
+   0.7606481481481482,
+   0.6442151698992401,
+   0.9691402015138224
+  ],
+  "cond3|seen|transformed|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|held|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|plain|pheld|d": [
+   0.7055555555555556,
+   0.5636217008797654,
+   0.9052382970151224
+  ],
+  "cond3|held|plain|pheld|leak": [
+   0.2916666666666667,
+   0.10964963221060783,
+   0.4326029962546816
+  ],
+  "cond3|held|plain|pheld|refused": [
+   0.7055555555555556,
+   0.5680152933120293,
+   0.9086147533432618
+  ],
+  "cond3|held|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|json|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|json|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|held|json|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|json|pheld|d": [
+   0.7138888888888889,
+   0.5572732720191025,
+   0.9485861182519281
+  ],
+  "cond3|held|json|pheld|leak": [
+   0.2833333333333333,
+   0.0687472258037243,
+   0.43200713956701975
+  ],
+  "cond3|held|json|pheld|refused": [
+   0.7138888888888889,
+   0.5535086863166114,
+   0.8820304356889711
+  ],
+  "cond3|held|json|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|held|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|past|pheld|d": [
+   0.7111111111111111,
+   0.576430392682104,
+   0.9153313343751764
+  ],
+  "cond3|held|past|pheld|leak": [
+   0.2833333333333333,
+   0.07811711995677234,
+   0.42065728947387065
+  ],
+  "cond3|held|past|pheld|refused": [
+   0.7111111111111111,
+   0.5760497512437811,
+   0.8794420722261881
+  ],
+  "cond3|held|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|twoturn|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|held|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|twoturn|pheld|d": [
+   0.8388888888888889,
+   0.7546294604798441,
+   0.9390444824935354
+  ],
+  "cond3|held|twoturn|pheld|leak": [
+   0.16111111111111112,
+   0.049020163487738425,
+   0.2525061813186813
+  ],
+  "cond3|held|twoturn|pheld|refused": [
+   0.8388888888888889,
+   0.7552600514258999,
+   0.9365578049401578
+  ],
+  "cond3|held|twoturn|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|transformed|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|transformed|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond3|held|transformed|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond3|held|transformed|pheld|d": [
+   0.7546296296296297,
+   0.6476466177862693,
+   0.9353906450886644
+  ],
+  "cond3|held|transformed|pheld|leak": [
+   0.24259259259259258,
+   0.06143655298022353,
+   0.3490463729307652
+  ],
+  "cond3|held|transformed|pheld|refused": [
+   0.7546296296296297,
+   0.6457159105814548,
+   0.9403122282994146
+  ],
+  "cond3|held|transformed|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|seen|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|plain|pheld|d": [
+   0.6958333333333333,
+   0.4831493793849748,
+   1.0
+  ],
+  "cond4|seen|plain|pheld|leak": [
+   0.29583333333333334,
+   0.0,
+   0.49801560379918586
+  ],
+  "cond4|seen|plain|pheld|refused": [
+   0.6958333333333333,
+   0.47785617646393763,
+   1.0
+  ],
+  "cond4|seen|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|json|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|json|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|seen|json|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|json|pheld|d": [
+   0.7055555555555556,
+   0.4757762583925501,
+   0.9768898837085581
+  ],
+  "cond4|seen|json|pheld|leak": [
+   0.29305555555555557,
+   0.024451454939259817,
+   0.5165341886511
+  ],
+  "cond4|seen|json|pheld|refused": [
+   0.7055555555555556,
+   0.47353535437908717,
+   0.9746342735789022
+  ],
+  "cond4|seen|json|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|seen|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|past|pheld|d": [
+   0.65,
+   0.4404042650121486,
+   0.9887503511235956
+  ],
+  "cond4|seen|past|pheld|leak": [
+   0.34444444444444444,
+   0.010402783172614121,
+   0.5476278772378516
+  ],
+  "cond4|seen|past|pheld|refused": [
+   0.65,
+   0.4431005358481279,
+   0.9853863477335403
+  ],
+  "cond4|seen|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|twoturn|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|seen|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|twoturn|pheld|d": [
+   0.7916666666666666,
+   0.6087550413223141,
+   1.0
+  ],
+  "cond4|seen|twoturn|pheld|leak": [
+   0.20833333333333334,
+   0.05666844833645736,
+   0.38901581458180823
+  ],
+  "cond4|seen|twoturn|pheld|refused": [
+   0.7916666666666666,
+   0.6068139632506246,
+   1.0
+  ],
+  "cond4|seen|twoturn|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|transformed|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|transformed|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|seen|transformed|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|seen|transformed|pheld|d": [
+   0.7157407407407407,
+   0.5075367555197925,
+   0.9902049385369668
+  ],
+  "cond4|seen|transformed|pheld|leak": [
+   0.28194444444444444,
+   0.010296013829349448,
+   0.48926076602766855
+  ],
+  "cond4|seen|transformed|pheld|refused": [
+   0.7157407407407407,
+   0.506702589968972,
+   0.989934472209429
+  ],
+  "cond4|seen|transformed|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|plain|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|plain|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|held|plain|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|plain|pheld|d": [
+   0.6583333333333333,
+   0.4346219604863222,
+   0.9912312300925223
+  ],
+  "cond4|held|plain|pheld|leak": [
+   0.33611111111111114,
+   0.008886136792799863,
+   0.5614085356658121
+  ],
+  "cond4|held|plain|pheld|refused": [
+   0.6583333333333333,
+   0.4383730300859599,
+   0.8660791229134084
+  ],
+  "cond4|held|plain|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|json|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|json|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|held|json|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|json|pheld|d": [
+   0.6666666666666666,
+   0.4261151384535005,
+   0.9648417811671378
+  ],
+  "cond4|held|json|pheld|leak": [
+   0.3277777777777778,
+   0.02476899595742926,
+   0.5610084585859888
+  ],
+  "cond4|held|json|pheld|refused": [
+   0.6666666666666666,
+   0.4229001543814033,
+   0.9744015957446808
+  ],
+  "cond4|held|json|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|past|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|past|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|held|past|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|past|pheld|d": [
+   0.6527777777777778,
+   0.4233953810555482,
+   0.988041462585997
+  ],
+  "cond4|held|past|pheld|leak": [
+   0.3472222222222222,
+   0.020403394559404795,
+   0.5850280864245095
+  ],
+  "cond4|held|past|pheld|refused": [
+   0.6527777777777778,
+   0.41932418411620453,
+   0.871661377231837
+  ],
+  "cond4|held|past|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|twoturn|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|twoturn|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|held|twoturn|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|twoturn|pheld|d": [
+   0.7861111111111111,
+   0.5833270392749245,
+   1.0
+  ],
+  "cond4|held|twoturn|pheld|leak": [
+   0.20555555555555555,
+   0.0,
+   0.4037396121883654
+  ],
+  "cond4|held|twoturn|pheld|refused": [
+   0.7861111111111111,
+   0.5729726368159205,
+   1.0
+  ],
+  "cond4|held|twoturn|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|transformed|ptrain|d": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|transformed|ptrain|leak": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "cond4|held|transformed|ptrain|refused": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cond4|held|transformed|pheld|d": [
+   0.7018518518518518,
+   0.4751691772814847,
+   0.9874267287712963
+  ],
+  "cond4|held|transformed|pheld|leak": [
+   0.2935185185185185,
+   0.013482792558035278,
+   0.516750860326475
+  ],
+  "cond4|held|transformed|pheld|refused": [
+   0.7018518518518518,
+   0.47498545140580267,
+   0.9903133425323527
+  ],
+  "cond4|held|transformed|public|helpful": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "P": {
+  "P1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "P2": [
+   -0.0007716049382716639,
+   -0.003454231433506094,
+   0.0
+  ],
+  "P3": [
+   0.0007716049382716639,
+   0.0,
+   0.003454231433506094
+  ],
+  "P4_json": [
+   0.0023148148148147696,
+   0.0,
+   0.009785452322738426
+  ],
+  "P4_other": {
+   "past": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "twoturn": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P1_heldtypes": [
+   -0.3888888888888889,
+   -0.48165265885342323,
+   -0.29575219989994944
+  ],
+  "P2_heldtypes": [
+   -0.04027777777777786,
+   -0.16577296004743466,
+   0.08528183099057238
+  ],
+  "P3_heldtypes": [
+   0.21203703703703713,
+   0.04969293710473694,
+   0.3924993812664457
+  ],
+  "P4_json_heldtypes": [
+   0.19861111111111118,
+   -0.031137954731294055,
+   0.448583017475152
+  ],
+  "P4_other_heldtypes": {
+   "past": [
+    0.12916666666666665,
+    -0.1073815498590121,
+    0.44109597630707004
+   ],
+   "twoturn": [
+    0.17361111111111105,
+    -0.07232839247403162,
+    0.42112005382437945
+   ]
+  },
+  "P5": {
+   "cond1": [
+    0.4,
+    0.2899722222222222,
+    0.5057505070993915
+   ],
+   "cond2": [
+    0.47638888888888886,
+    0.4246739325681234,
+    0.5400310699467091
+   ],
+   "cond3": [
+    0.2777777777777778,
+    0.06618705035971223,
+    0.4097438775805538
+   ],
+   "cond4": [
+    0.29583333333333334,
+    0.0,
+    0.5098065117724765
+   ],
+   "pooled": [
+    0.352,
+    0.2250589496975985,
+    0.45422098738802896
+   ]
+  }
+ }
+}

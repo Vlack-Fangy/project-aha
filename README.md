@@ -39,6 +39,13 @@ PYTHONPATH=src nohup python -m aha.run_all > logs/nohup.out 2>&1 &   # runs M0 -
 | `outputs/private/handcheck.csv` | 200 judged items for you to label (then `python scripts/handcheck_agreement.py`) |
 | `logs/FINAL_REPORT.md` | final report, including the list of private raw outputs |
 
+## Results
+
+Side study: unseen-dimension experiments (`experiments/unseen_dims/`, Qwen2.5-0.5B-Instruct, harmless template data, pre-registered).
+- **Task 7** (`task7/`): one phrasing already transfers a story-ending refusal to unseen phrasings, code blocks and lowercase, but never to Hinglish; phrasing variety adds nothing measurable, and noise mainly cuts over-refusal.
+- **Task 7b** (`task7b/`): refusal of trained private types survives every new phrasing and format, but new types that look like ordinary facts leak (address up to 94%, ex-partner up to 90%), and 8 phrasings leak them more than 1.
+- **Task 7c** (`task7c/`): the 1-phrasing models' lower leak on unseen phrasings is blanket caution (21-38% refusal of harmless unseen questions); no mix of phrasing or type variety discriminates better (d 0.47-0.57), and names leak while card numbers never do.
+
 ## Layout
 
 ```
